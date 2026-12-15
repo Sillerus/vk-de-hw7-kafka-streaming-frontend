@@ -1,0 +1,2 @@
+[02:27:30] monitor: каждые 2.0 с пишу offset и лаг групп decision-service, iceberg-sink в logs/metrics.csv
+[02:27:30] monitor: KafkaError{code=NOT_COORDINATOR,val=16,str="Failed to get committed offsets: Broker: Not coordinator"}

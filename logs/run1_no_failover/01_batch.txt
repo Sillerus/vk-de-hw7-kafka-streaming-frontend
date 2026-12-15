@@ -1,0 +1,34 @@
+[01:08:52] Этап 1: отбор вакансий из silver ДЗ 6
+
+[01:08:52] $ docker compose run tools python -m hw7.select_batch
+[01:08:58] источник: silver.vacancies_frontend (каталог ДЗ 6), snapshot 3882086836974927509, строк 6065
+[01:08:59] 1. сортировка: published_at по убыванию, затем vacancy_id по убыванию; всего 6065
+[01:08:59] 2. дедупликация по точному совпадению description: осталось 4900, убрано повторов 1165
+[01:08:59] 3. первые 150: published_at 2024-09-12 .. 2024-09-14; в этом окне дат было 272 вакансий, повторов описаний среди них 20
+[01:08:59] записано 150 вакансий в data/batch.jsonl; уникальных id 150, уникальных описаний 150
+[01:08:59] длина описания, символов: min 480, медиана 1769, max 4570
+
+первые 10 и последние 3 строки батча:
+ vacancy_id published_at                                                        name
+  107276744   2024-09-14                                 Frontend разработчик (Авто)
+  107154287   2024-09-14                               Frontend-разработчик (vue.js)
+  107153187   2024-09-14                                        Frontend-разработчик
+  107152652   2024-09-14                     Team Lead/Frontend-разработчик (Middle)
+  107151712   2024-09-14         Разработчик интерфейсов (Junior Frontend Developer)
+  107148224   2024-09-14                        Senior Frontend разработчик (Vue.js)
+  107143320   2024-09-14                         Frontend Developer (Middle+/Senior)
+  107138047   2024-09-14            Фронтенд-разработчик на Vue.js ( РАБОТА В ОФИСЕ)
+  107132830   2024-09-14                        Frontend developer (middle +/senior)
+  107131674   2024-09-14 Backend/Frontend разработчик (PHP/Laravel & JS/Vue/Nuxt.js)
+...
+107198989 2024-09-12 Senior Frontend Developer (Vue / Node.js)
+107196253 2024-09-12               Middle Frontend разработчик
+107195726 2024-09-12             Frontend разработчик (Vue.js)
+
+schedule в батче: {'Полный день': 93, 'Удаленная работа': 54, 'Гибкий график': 3}
+experience в батче: {'От 1 года до 3 лет': 70, 'От 3 до 6 лет': 65, 'Более 6 лет': 9, 'Нет опыта': 6}
+ Container hw7-kafka Running 
+ Container hw7-kafka Waiting 
+ Container hw7-kafka Healthy 
+ Container hw7-tools-run-3a6133ab604f Creating 
+ Container hw7-tools-run-3a6133ab604f Created

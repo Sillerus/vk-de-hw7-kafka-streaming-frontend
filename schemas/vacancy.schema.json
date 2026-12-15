@@ -1,0 +1,14 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "vacancy.schema.json",
+  "title": "Сообщение топика vacancies: одна вакансия",
+  "type": "object",
+  "properties": {
+    "vacancy_id": {"type": "integer", "description": "номер вакансии hh.ru"},
+    "name": {"type": "string", "description": "название вакансии"},
+    "description": {"type": "string", "description": "текст описания"},
+    "sent_at": {"type": "string", "format": "date-time", "description": "время отправки в топик, ISO 8601"}
+  },
+  "required": ["vacancy_id", "name", "description", "sent_at"],
+  "additionalProperties": false
+}

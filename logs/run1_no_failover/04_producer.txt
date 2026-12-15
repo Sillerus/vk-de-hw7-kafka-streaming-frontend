@@ -1,0 +1,18 @@
+
+[02:06:31] $ docker compose run producer
+[02:06:34] отправляю 150 вакансий в топик vacancies, пауза между сообщениями 0.2 с
+[02:06:34]   1/150 vacancy_id=107276744 -> vacancies[0] offset 0, sent_at 2026-12-10T02:06:34+03:00
+[02:06:34]   2/150 vacancy_id=107154287 -> vacancies[0] offset 1, sent_at 2026-12-10T02:06:34+03:00
+[02:06:34]   3/150 vacancy_id=107153187 -> vacancies[0] offset 2, sent_at 2026-12-10T02:06:34+03:00
+[02:06:39]  25/150 vacancy_id=106652592 -> vacancies[0] offset 24, sent_at 2026-12-10T02:06:39+03:00
+[02:06:44]  50/150 vacancy_id=106364281 -> vacancies[0] offset 49, sent_at 2026-12-10T02:06:44+03:00
+[02:06:49]  75/150 vacancy_id=107268781 -> vacancies[0] offset 74, sent_at 2026-12-10T02:06:49+03:00
+[02:06:54] 100/150 vacancy_id=107028340 -> vacancies[0] offset 99, sent_at 2026-12-10T02:06:54+03:00
+[02:07:00] 125/150 vacancy_id=103890025 -> vacancies[0] offset 124, sent_at 2026-12-10T02:07:00+03:00
+[02:07:05] 150/150 vacancy_id=107195726 -> vacancies[0] offset 149, sent_at 2026-12-10T02:07:05+03:00
+[02:07:05] готово: доставлено 150, offset 0..149
+ Container hw7-kafka Running 
+ Container hw7-kafka Waiting 
+ Container hw7-kafka Healthy 
+ Container hw7-producer-run-5e5062415d40 Creating 
+ Container hw7-producer-run-5e5062415d40 Created

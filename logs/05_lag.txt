@@ -1,0 +1,2368 @@
+
+===== 02:28:51
+
+[02:28:51] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group decision-service
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+decision-service vacancies       0          -               150             -               rdkafka-4de966ed-68e5-45aa-83e7-290a19b767e6 /172.21.0.4     rdkafka
+
+[02:29:05] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group iceberg-sink
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+iceberg-sink    answers         0          -               0               -               rdkafka-18ddbf7b-e76f-4086-9519-e16b4263e730 /172.21.0.5     rdkafka
+
+===== 02:29:46
+
+[02:29:46] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group decision-service
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+decision-service vacancies       0          1               150             149             rdkafka-4de966ed-68e5-45aa-83e7-290a19b767e6 /172.21.0.4     rdkafka
+
+[02:29:55] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group iceberg-sink
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+iceberg-sink    answers         0          1               2               1               rdkafka-18ddbf7b-e76f-4086-9519-e16b4263e730 /172.21.0.5     rdkafka
+
+===== 02:30:35
+
+[02:30:35] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group decision-service
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+decision-service vacancies       0          2               150             148             rdkafka-4de966ed-68e5-45aa-83e7-290a19b767e6 /172.21.0.4     rdkafka
+
+[02:30:46] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group iceberg-sink
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+iceberg-sink    answers         0          3               4               1               rdkafka-18ddbf7b-e76f-4086-9519-e16b4263e730 /172.21.0.5     rdkafka
+
+===== 02:31:26
+
+[02:31:26] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group decision-service
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+decision-service vacancies       0          3               150             147             rdkafka-4de966ed-68e5-45aa-83e7-290a19b767e6 /172.21.0.4     rdkafka
+
+[02:31:35] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group iceberg-sink
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+iceberg-sink    answers         0          5               6               1               rdkafka-18ddbf7b-e76f-4086-9519-e16b4263e730 /172.21.0.5     rdkafka
+
+===== 02:32:14
+
+[02:32:14] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group decision-service
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+decision-service vacancies       0          3               150             147             rdkafka-4de966ed-68e5-45aa-83e7-290a19b767e6 /172.21.0.4     rdkafka
+
+[02:32:23] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group iceberg-sink
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+iceberg-sink    answers         0          5               6               1               rdkafka-18ddbf7b-e76f-4086-9519-e16b4263e730 /172.21.0.5     rdkafka
+
+===== 02:33:02
+
+[02:33:02] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group decision-service
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+decision-service vacancies       0          4               150             146             rdkafka-4de966ed-68e5-45aa-83e7-290a19b767e6 /172.21.0.4     rdkafka
+
+[02:33:10] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group iceberg-sink
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+iceberg-sink    answers         0          7               8               1               rdkafka-18ddbf7b-e76f-4086-9519-e16b4263e730 /172.21.0.5     rdkafka
+
+===== 02:33:50
+
+[02:33:50] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group decision-service
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+decision-service vacancies       0          5               150             145             rdkafka-4de966ed-68e5-45aa-83e7-290a19b767e6 /172.21.0.4     rdkafka
+
+[02:33:59] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group iceberg-sink
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+iceberg-sink    answers         0          9               10              1               rdkafka-18ddbf7b-e76f-4086-9519-e16b4263e730 /172.21.0.5     rdkafka
+
+===== 02:34:37
+
+[02:34:37] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group decision-service
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+decision-service vacancies       0          6               150             144             rdkafka-4de966ed-68e5-45aa-83e7-290a19b767e6 /172.21.0.4     rdkafka
+
+[02:34:46] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group iceberg-sink
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+iceberg-sink    answers         0          11              12              1               rdkafka-18ddbf7b-e76f-4086-9519-e16b4263e730 /172.21.0.5     rdkafka
+
+===== 02:35:25
+
+[02:35:25] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group decision-service
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+decision-service vacancies       0          7               150             143             rdkafka-4de966ed-68e5-45aa-83e7-290a19b767e6 /172.21.0.4     rdkafka
+
+[02:35:34] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group iceberg-sink
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+iceberg-sink    answers         0          13              14              1               rdkafka-18ddbf7b-e76f-4086-9519-e16b4263e730 /172.21.0.5     rdkafka
+
+===== 02:36:12
+
+[02:36:12] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group decision-service
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+decision-service vacancies       0          8               150             142             rdkafka-4de966ed-68e5-45aa-83e7-290a19b767e6 /172.21.0.4     rdkafka
+
+[02:36:22] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group iceberg-sink
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+iceberg-sink    answers         0          15              16              1               rdkafka-18ddbf7b-e76f-4086-9519-e16b4263e730 /172.21.0.5     rdkafka
+
+===== 02:37:04
+
+[02:37:04] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group decision-service
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+decision-service vacancies       0          9               150             141             rdkafka-4de966ed-68e5-45aa-83e7-290a19b767e6 /172.21.0.4     rdkafka
+
+[02:37:12] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group iceberg-sink
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+iceberg-sink    answers         0          17              18              1               rdkafka-18ddbf7b-e76f-4086-9519-e16b4263e730 /172.21.0.5     rdkafka
+
+===== 02:37:51
+
+[02:37:51] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group decision-service
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+decision-service vacancies       0          10              150             140             rdkafka-4de966ed-68e5-45aa-83e7-290a19b767e6 /172.21.0.4     rdkafka
+
+[02:38:00] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group iceberg-sink
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+iceberg-sink    answers         0          19              20              1               rdkafka-18ddbf7b-e76f-4086-9519-e16b4263e730 /172.21.0.5     rdkafka
+
+===== 02:38:38
+
+[02:38:38] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group decision-service
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+decision-service vacancies       0          11              150             139             rdkafka-4de966ed-68e5-45aa-83e7-290a19b767e6 /172.21.0.4     rdkafka
+
+[02:38:46] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group iceberg-sink
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+iceberg-sink    answers         0          21              22              1               rdkafka-18ddbf7b-e76f-4086-9519-e16b4263e730 /172.21.0.5     rdkafka
+
+===== 02:39:27
+
+[02:39:27] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group decision-service
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+decision-service vacancies       0          12              150             138             rdkafka-4de966ed-68e5-45aa-83e7-290a19b767e6 /172.21.0.4     rdkafka
+
+[02:39:36] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group iceberg-sink
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+iceberg-sink    answers         0          23              24              1               rdkafka-18ddbf7b-e76f-4086-9519-e16b4263e730 /172.21.0.5     rdkafka
+
+===== 02:40:15
+
+[02:40:15] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group decision-service
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+decision-service vacancies       0          12              150             138             rdkafka-4de966ed-68e5-45aa-83e7-290a19b767e6 /172.21.0.4     rdkafka
+
+[02:40:26] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group iceberg-sink
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+iceberg-sink    answers         0          25              26              1               rdkafka-18ddbf7b-e76f-4086-9519-e16b4263e730 /172.21.0.5     rdkafka
+
+===== 02:41:11
+
+[02:41:11] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group decision-service
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+decision-service vacancies       0          13              150             137             rdkafka-4de966ed-68e5-45aa-83e7-290a19b767e6 /172.21.0.4     rdkafka
+
+[02:41:22] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group iceberg-sink
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+iceberg-sink    answers         0          25              26              1               rdkafka-18ddbf7b-e76f-4086-9519-e16b4263e730 /172.21.0.5     rdkafka
+
+===== 02:42:04
+
+[02:42:04] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group decision-service
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+decision-service vacancies       0          13              150             137             rdkafka-4de966ed-68e5-45aa-83e7-290a19b767e6 /172.21.0.4     rdkafka
+
+[02:42:13] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group iceberg-sink
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+iceberg-sink    answers         0          25              26              1               rdkafka-18ddbf7b-e76f-4086-9519-e16b4263e730 /172.21.0.5     rdkafka
+
+===== 02:42:55
+
+[02:42:55] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group decision-service
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+decision-service vacancies       0          14              150             136             rdkafka-4de966ed-68e5-45aa-83e7-290a19b767e6 /172.21.0.4     rdkafka
+
+[02:43:07] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group iceberg-sink
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+iceberg-sink    answers         0          27              28              1               rdkafka-18ddbf7b-e76f-4086-9519-e16b4263e730 /172.21.0.5     rdkafka
+
+===== 02:43:47
+
+[02:43:47] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group decision-service
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+decision-service vacancies       0          14              150             136             rdkafka-4de966ed-68e5-45aa-83e7-290a19b767e6 /172.21.0.4     rdkafka
+
+[02:43:57] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group iceberg-sink
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+iceberg-sink    answers         0          29              30              1               rdkafka-18ddbf7b-e76f-4086-9519-e16b4263e730 /172.21.0.5     rdkafka
+
+===== 02:44:37
+
+[02:44:37] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group decision-service
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+decision-service vacancies       0          15              150             135             rdkafka-4de966ed-68e5-45aa-83e7-290a19b767e6 /172.21.0.4     rdkafka
+
+[02:44:47] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group iceberg-sink
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+iceberg-sink    answers         0          29              30              1               rdkafka-18ddbf7b-e76f-4086-9519-e16b4263e730 /172.21.0.5     rdkafka
+
+===== 02:45:28
+
+[02:45:28] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group decision-service
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+decision-service vacancies       0          15              150             135             rdkafka-4de966ed-68e5-45aa-83e7-290a19b767e6 /172.21.0.4     rdkafka
+
+[02:45:40] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group iceberg-sink
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+iceberg-sink    answers         0          29              30              1               rdkafka-18ddbf7b-e76f-4086-9519-e16b4263e730 /172.21.0.5     rdkafka
+
+===== 02:46:21
+
+[02:46:21] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group decision-service
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+decision-service vacancies       0          16              150             134             rdkafka-4de966ed-68e5-45aa-83e7-290a19b767e6 /172.21.0.4     rdkafka
+
+[02:46:31] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group iceberg-sink
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+iceberg-sink    answers         0          31              32              1               rdkafka-18ddbf7b-e76f-4086-9519-e16b4263e730 /172.21.0.5     rdkafka
+
+===== 02:47:10
+
+[02:47:10] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group decision-service
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+decision-service vacancies       0          16              150             134             rdkafka-4de966ed-68e5-45aa-83e7-290a19b767e6 /172.21.0.4     rdkafka
+
+[02:47:19] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group iceberg-sink
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+iceberg-sink    answers         0          31              34              3               rdkafka-18ddbf7b-e76f-4086-9519-e16b4263e730 /172.21.0.5     rdkafka
+
+===== 02:47:57
+
+[02:47:57] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group decision-service
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+decision-service vacancies       0          18              150             132             rdkafka-4de966ed-68e5-45aa-83e7-290a19b767e6 /172.21.0.4     rdkafka
+
+[02:48:06] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group iceberg-sink
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+iceberg-sink    answers         0          35              36              1               rdkafka-18ddbf7b-e76f-4086-9519-e16b4263e730 /172.21.0.5     rdkafka
+
+===== 02:48:43
+
+[02:48:43] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group decision-service
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+decision-service vacancies       0          18              150             132             rdkafka-4de966ed-68e5-45aa-83e7-290a19b767e6 /172.21.0.4     rdkafka
+
+[02:48:51] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group iceberg-sink
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+iceberg-sink    answers         0          35              36              1               rdkafka-18ddbf7b-e76f-4086-9519-e16b4263e730 /172.21.0.5     rdkafka
+
+===== 02:49:30
+
+[02:49:30] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group decision-service
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+decision-service vacancies       0          20              150             130             rdkafka-4de966ed-68e5-45aa-83e7-290a19b767e6 /172.21.0.4     rdkafka
+
+[02:49:38] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group iceberg-sink
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+iceberg-sink    answers         0          39              40              1               rdkafka-18ddbf7b-e76f-4086-9519-e16b4263e730 /172.21.0.5     rdkafka
+
+===== 02:50:17
+
+[02:50:17] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group decision-service
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+decision-service vacancies       0          21              150             129             rdkafka-4de966ed-68e5-45aa-83e7-290a19b767e6 /172.21.0.4     rdkafka
+
+[02:50:27] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group iceberg-sink
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+iceberg-sink    answers         0          41              42              1               rdkafka-18ddbf7b-e76f-4086-9519-e16b4263e730 /172.21.0.5     rdkafka
+
+===== 02:51:06
+
+[02:51:06] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group decision-service
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+decision-service vacancies       0          21              150             129             rdkafka-4de966ed-68e5-45aa-83e7-290a19b767e6 /172.21.0.4     rdkafka
+
+[02:51:15] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group iceberg-sink
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+iceberg-sink    answers         0          41              44              3               rdkafka-18ddbf7b-e76f-4086-9519-e16b4263e730 /172.21.0.5     rdkafka
+
+===== 02:51:53
+
+[02:51:53] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group decision-service
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+decision-service vacancies       0          22              150             128             rdkafka-4de966ed-68e5-45aa-83e7-290a19b767e6 /172.21.0.4     rdkafka
+
+[02:52:01] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group iceberg-sink
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+iceberg-sink    answers         0          43              44              1               rdkafka-18ddbf7b-e76f-4086-9519-e16b4263e730 /172.21.0.5     rdkafka
+
+===== 02:52:40
+
+[02:52:40] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group decision-service
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+decision-service vacancies       0          23              150             127             rdkafka-4de966ed-68e5-45aa-83e7-290a19b767e6 /172.21.0.4     rdkafka
+
+[02:52:49] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group iceberg-sink
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+iceberg-sink    answers         0          45              46              1               rdkafka-18ddbf7b-e76f-4086-9519-e16b4263e730 /172.21.0.5     rdkafka
+
+===== 02:53:28
+
+[02:53:28] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group decision-service
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+decision-service vacancies       0          24              150             126             rdkafka-4de966ed-68e5-45aa-83e7-290a19b767e6 /172.21.0.4     rdkafka
+
+[02:53:37] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group iceberg-sink
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+iceberg-sink    answers         0          47              48              1               rdkafka-18ddbf7b-e76f-4086-9519-e16b4263e730 /172.21.0.5     rdkafka
+
+===== 02:54:16
+
+[02:54:16] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group decision-service
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+decision-service vacancies       0          25              150             125             rdkafka-4de966ed-68e5-45aa-83e7-290a19b767e6 /172.21.0.4     rdkafka
+
+[02:54:25] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group iceberg-sink
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+iceberg-sink    answers         0          49              50              1               rdkafka-18ddbf7b-e76f-4086-9519-e16b4263e730 /172.21.0.5     rdkafka
+
+===== 02:55:03
+
+[02:55:03] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group decision-service
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+decision-service vacancies       0          26              150             124             rdkafka-4de966ed-68e5-45aa-83e7-290a19b767e6 /172.21.0.4     rdkafka
+
+[02:55:11] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group iceberg-sink
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+iceberg-sink    answers         0          51              52              1               rdkafka-18ddbf7b-e76f-4086-9519-e16b4263e730 /172.21.0.5     rdkafka
+
+===== 02:55:49
+
+[02:55:49] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group decision-service
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+decision-service vacancies       0          27              150             123             rdkafka-4de966ed-68e5-45aa-83e7-290a19b767e6 /172.21.0.4     rdkafka
+
+[02:55:58] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group iceberg-sink
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+iceberg-sink    answers         0          53              54              1               rdkafka-18ddbf7b-e76f-4086-9519-e16b4263e730 /172.21.0.5     rdkafka
+
+===== 02:56:37
+
+[02:56:37] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group decision-service
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+decision-service vacancies       0          29              150             121             rdkafka-4de966ed-68e5-45aa-83e7-290a19b767e6 /172.21.0.4     rdkafka
+
+[02:56:45] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group iceberg-sink
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+iceberg-sink    answers         0          57              58              1               rdkafka-18ddbf7b-e76f-4086-9519-e16b4263e730 /172.21.0.5     rdkafka
+
+===== 02:57:23
+
+[02:57:23] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group decision-service
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+decision-service vacancies       0          30              150             120             rdkafka-4de966ed-68e5-45aa-83e7-290a19b767e6 /172.21.0.4     rdkafka
+
+[02:57:31] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group iceberg-sink
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+iceberg-sink    answers         0          59              60              1               rdkafka-18ddbf7b-e76f-4086-9519-e16b4263e730 /172.21.0.5     rdkafka
+
+===== 02:58:08
+
+[02:58:08] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group decision-service
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+decision-service vacancies       0          30              150             120             rdkafka-4de966ed-68e5-45aa-83e7-290a19b767e6 /172.21.0.4     rdkafka
+
+[02:58:16] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group iceberg-sink
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+iceberg-sink    answers         0          59              62              3               rdkafka-18ddbf7b-e76f-4086-9519-e16b4263e730 /172.21.0.5     rdkafka
+
+===== 02:58:53
+
+[02:58:53] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group decision-service
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+decision-service vacancies       0          32              150             118             rdkafka-4de966ed-68e5-45aa-83e7-290a19b767e6 /172.21.0.4     rdkafka
+
+[02:59:02] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group iceberg-sink
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+iceberg-sink    answers         0          63              64              1               rdkafka-18ddbf7b-e76f-4086-9519-e16b4263e730 /172.21.0.5     rdkafka
+
+===== 02:59:40
+
+[02:59:40] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group decision-service
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+decision-service vacancies       0          33              150             117             rdkafka-4de966ed-68e5-45aa-83e7-290a19b767e6 /172.21.0.4     rdkafka
+
+[02:59:47] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group iceberg-sink
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+iceberg-sink    answers         0          65              66              1               rdkafka-18ddbf7b-e76f-4086-9519-e16b4263e730 /172.21.0.5     rdkafka
+
+===== 03:00:25
+
+[03:00:25] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group decision-service
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+decision-service vacancies       0          33              150             117             rdkafka-4de966ed-68e5-45aa-83e7-290a19b767e6 /172.21.0.4     rdkafka
+
+[03:00:34] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group iceberg-sink
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+iceberg-sink    answers         0          65              66              1               rdkafka-18ddbf7b-e76f-4086-9519-e16b4263e730 /172.21.0.5     rdkafka
+
+===== 03:01:13
+
+[03:01:13] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group decision-service
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+decision-service vacancies       0          34              150             116             rdkafka-4de966ed-68e5-45aa-83e7-290a19b767e6 /172.21.0.4     rdkafka
+
+[03:01:21] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group iceberg-sink
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+iceberg-sink    answers         0          67              68              1               rdkafka-18ddbf7b-e76f-4086-9519-e16b4263e730 /172.21.0.5     rdkafka
+
+===== 03:01:58
+
+[03:01:58] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group decision-service
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+decision-service vacancies       0          35              150             115             rdkafka-4de966ed-68e5-45aa-83e7-290a19b767e6 /172.21.0.4     rdkafka
+
+[03:02:06] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group iceberg-sink
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+iceberg-sink    answers         0          69              72              3               rdkafka-18ddbf7b-e76f-4086-9519-e16b4263e730 /172.21.0.5     rdkafka
+
+===== 03:02:44
+
+[03:02:44] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group decision-service
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+decision-service vacancies       0          37              150             113             rdkafka-4de966ed-68e5-45aa-83e7-290a19b767e6 /172.21.0.4     rdkafka
+
+[03:02:52] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group iceberg-sink
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+iceberg-sink    answers         0          73              74              1               rdkafka-18ddbf7b-e76f-4086-9519-e16b4263e730 /172.21.0.5     rdkafka
+
+===== 03:03:29
+
+[03:03:29] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group decision-service
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+decision-service vacancies       0          38              150             112             rdkafka-4de966ed-68e5-45aa-83e7-290a19b767e6 /172.21.0.4     rdkafka
+
+[03:03:37] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group iceberg-sink
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+iceberg-sink    answers         0          75              76              1               rdkafka-18ddbf7b-e76f-4086-9519-e16b4263e730 /172.21.0.5     rdkafka
+
+===== 03:04:14
+
+[03:04:14] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group decision-service
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+decision-service vacancies       0          39              150             111             rdkafka-4de966ed-68e5-45aa-83e7-290a19b767e6 /172.21.0.4     rdkafka
+
+[03:04:21] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group iceberg-sink
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+iceberg-sink    answers         0          77              78              1               rdkafka-18ddbf7b-e76f-4086-9519-e16b4263e730 /172.21.0.5     rdkafka
+
+===== 03:04:59
+
+[03:04:59] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group decision-service
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+decision-service vacancies       0          40              150             110             rdkafka-4de966ed-68e5-45aa-83e7-290a19b767e6 /172.21.0.4     rdkafka
+
+[03:05:06] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group iceberg-sink
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+iceberg-sink    answers         0          79              80              1               rdkafka-18ddbf7b-e76f-4086-9519-e16b4263e730 /172.21.0.5     rdkafka
+
+===== 03:05:44
+
+[03:05:44] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group decision-service
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+decision-service vacancies       0          40              150             110             rdkafka-4de966ed-68e5-45aa-83e7-290a19b767e6 /172.21.0.4     rdkafka
+
+[03:05:52] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group iceberg-sink
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+iceberg-sink    answers         0          79              80              1               rdkafka-18ddbf7b-e76f-4086-9519-e16b4263e730 /172.21.0.5     rdkafka
+
+===== 03:06:30
+
+[03:06:30] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group decision-service
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+decision-service vacancies       0          41              150             109             rdkafka-4de966ed-68e5-45aa-83e7-290a19b767e6 /172.21.0.4     rdkafka
+
+[03:06:41] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group iceberg-sink
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+iceberg-sink    answers         0          81              82              1               rdkafka-18ddbf7b-e76f-4086-9519-e16b4263e730 /172.21.0.5     rdkafka
+
+===== 03:07:27
+
+[03:07:27] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group decision-service
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+decision-service vacancies       0          41              150             109             rdkafka-4de966ed-68e5-45aa-83e7-290a19b767e6 /172.21.0.4     rdkafka
+
+[03:07:40] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group iceberg-sink
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+iceberg-sink    answers         0          81              82              1               rdkafka-18ddbf7b-e76f-4086-9519-e16b4263e730 /172.21.0.5     rdkafka
+
+===== 03:08:21
+
+[03:08:21] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group decision-service
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+decision-service vacancies       0          42              150             108             rdkafka-4de966ed-68e5-45aa-83e7-290a19b767e6 /172.21.0.4     rdkafka
+
+[03:08:31] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group iceberg-sink
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+iceberg-sink    answers         0          83              84              1               rdkafka-18ddbf7b-e76f-4086-9519-e16b4263e730 /172.21.0.5     rdkafka
+
+===== 03:09:13
+
+[03:09:13] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group decision-service
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+decision-service vacancies       0          42              150             108             rdkafka-4de966ed-68e5-45aa-83e7-290a19b767e6 /172.21.0.4     rdkafka
+
+[03:09:23] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group iceberg-sink
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+iceberg-sink    answers         0          83              84              1               rdkafka-18ddbf7b-e76f-4086-9519-e16b4263e730 /172.21.0.5     rdkafka
+
+===== 03:10:03
+
+[03:10:03] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group decision-service
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+decision-service vacancies       0          44              150             106             rdkafka-4de966ed-68e5-45aa-83e7-290a19b767e6 /172.21.0.4     rdkafka
+
+[03:10:15] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group iceberg-sink
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+iceberg-sink    answers         0          87              88              1               rdkafka-18ddbf7b-e76f-4086-9519-e16b4263e730 /172.21.0.5     rdkafka
+
+===== 03:10:56
+
+[03:10:56] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group decision-service
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+decision-service vacancies       0          45              150             105             rdkafka-4de966ed-68e5-45aa-83e7-290a19b767e6 /172.21.0.4     rdkafka
+
+[03:11:07] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group iceberg-sink
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+iceberg-sink    answers         0          89              90              1               rdkafka-18ddbf7b-e76f-4086-9519-e16b4263e730 /172.21.0.5     rdkafka
+
+===== 03:11:46
+
+[03:11:46] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group decision-service
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+decision-service vacancies       0          47              150             103             rdkafka-4de966ed-68e5-45aa-83e7-290a19b767e6 /172.21.0.4     rdkafka
+
+[03:11:56] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group iceberg-sink
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+iceberg-sink    answers         0          93              94              1               rdkafka-18ddbf7b-e76f-4086-9519-e16b4263e730 /172.21.0.5     rdkafka
+
+===== 03:12:37
+
+[03:12:37] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group decision-service
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+decision-service vacancies       0          48              150             102             rdkafka-4de966ed-68e5-45aa-83e7-290a19b767e6 /172.21.0.4     rdkafka
+
+[03:12:49] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group iceberg-sink
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+iceberg-sink    answers         0          95              96              1               rdkafka-18ddbf7b-e76f-4086-9519-e16b4263e730 /172.21.0.5     rdkafka
+
+===== 03:13:33
+
+[03:13:33] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group decision-service
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+decision-service vacancies       0          48              150             102             rdkafka-4de966ed-68e5-45aa-83e7-290a19b767e6 /172.21.0.4     rdkafka
+
+[03:13:48] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group iceberg-sink
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+iceberg-sink    answers         0          95              96              1               rdkafka-18ddbf7b-e76f-4086-9519-e16b4263e730 /172.21.0.5     rdkafka
+
+===== 03:14:32
+
+[03:14:32] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group decision-service
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+decision-service vacancies       0          49              150             101             rdkafka-4de966ed-68e5-45aa-83e7-290a19b767e6 /172.21.0.4     rdkafka
+
+[03:14:45] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group iceberg-sink
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+iceberg-sink    answers         0          97              98              1               rdkafka-18ddbf7b-e76f-4086-9519-e16b4263e730 /172.21.0.5     rdkafka
+
+===== 03:15:26
+
+[03:15:26] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group decision-service
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+decision-service vacancies       0          49              150             101             rdkafka-4de966ed-68e5-45aa-83e7-290a19b767e6 /172.21.0.4     rdkafka
+
+[03:15:37] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group iceberg-sink
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+iceberg-sink    answers         0          97              98              1               rdkafka-18ddbf7b-e76f-4086-9519-e16b4263e730 /172.21.0.5     rdkafka
+
+===== 03:16:18
+
+[03:16:18] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group decision-service
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+decision-service vacancies       0          49              150             101             rdkafka-4de966ed-68e5-45aa-83e7-290a19b767e6 /172.21.0.4     rdkafka
+
+[03:16:30] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group iceberg-sink
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+iceberg-sink    answers         0          97              98              1               rdkafka-18ddbf7b-e76f-4086-9519-e16b4263e730 /172.21.0.5     rdkafka
+
+===== 03:17:09
+
+[03:17:09] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group decision-service
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+decision-service vacancies       0          50              150             100             rdkafka-4de966ed-68e5-45aa-83e7-290a19b767e6 /172.21.0.4     rdkafka
+
+[03:17:19] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group iceberg-sink
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+iceberg-sink    answers         0          99              100             1               rdkafka-18ddbf7b-e76f-4086-9519-e16b4263e730 /172.21.0.5     rdkafka
+
+===== 03:18:01
+
+[03:18:01] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group decision-service
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+decision-service vacancies       0          50              150             100             rdkafka-4de966ed-68e5-45aa-83e7-290a19b767e6 /172.21.0.4     rdkafka
+
+[03:18:13] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group iceberg-sink
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+iceberg-sink    answers         0          99              100             1               rdkafka-18ddbf7b-e76f-4086-9519-e16b4263e730 /172.21.0.5     rdkafka
+
+===== 03:18:54
+
+[03:18:54] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group decision-service
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+decision-service vacancies       0          51              150             99              rdkafka-4de966ed-68e5-45aa-83e7-290a19b767e6 /172.21.0.4     rdkafka
+
+[03:19:05] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group iceberg-sink
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+iceberg-sink    answers         0          101             102             1               rdkafka-18ddbf7b-e76f-4086-9519-e16b4263e730 /172.21.0.5     rdkafka
+
+===== 03:19:45
+
+[03:19:45] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group decision-service
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+decision-service vacancies       0          52              150             98              rdkafka-4de966ed-68e5-45aa-83e7-290a19b767e6 /172.21.0.4     rdkafka
+
+[03:19:55] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group iceberg-sink
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+iceberg-sink    answers         0          103             104             1               rdkafka-18ddbf7b-e76f-4086-9519-e16b4263e730 /172.21.0.5     rdkafka
+
+===== 03:20:37
+
+[03:20:37] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group decision-service
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+decision-service vacancies       0          52              150             98              rdkafka-4de966ed-68e5-45aa-83e7-290a19b767e6 /172.21.0.4     rdkafka
+
+[03:20:47] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group iceberg-sink
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+iceberg-sink    answers         0          103             104             1               rdkafka-18ddbf7b-e76f-4086-9519-e16b4263e730 /172.21.0.5     rdkafka
+
+===== 03:21:31
+
+[03:21:31] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group decision-service
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+decision-service vacancies       0          53              150             97              rdkafka-4de966ed-68e5-45aa-83e7-290a19b767e6 /172.21.0.4     rdkafka
+
+[03:21:41] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group iceberg-sink
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+iceberg-sink    answers         0          105             106             1               rdkafka-18ddbf7b-e76f-4086-9519-e16b4263e730 /172.21.0.5     rdkafka
+
+===== 03:22:21
+
+[03:22:21] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group decision-service
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+decision-service vacancies       0          53              150             97              rdkafka-4de966ed-68e5-45aa-83e7-290a19b767e6 /172.21.0.4     rdkafka
+
+[03:22:31] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group iceberg-sink
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+iceberg-sink    answers         0          105             108             3               rdkafka-18ddbf7b-e76f-4086-9519-e16b4263e730 /172.21.0.5     rdkafka
+
+===== 03:23:12
+
+[03:23:12] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group decision-service
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+decision-service vacancies       0          54              150             96              rdkafka-4de966ed-68e5-45aa-83e7-290a19b767e6 /172.21.0.4     rdkafka
+
+[03:23:21] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group iceberg-sink
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+iceberg-sink    answers         0          107             108             1               rdkafka-18ddbf7b-e76f-4086-9519-e16b4263e730 /172.21.0.5     rdkafka
+
+===== 03:23:59
+
+[03:23:59] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group decision-service
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+decision-service vacancies       0          55              150             95              rdkafka-4de966ed-68e5-45aa-83e7-290a19b767e6 /172.21.0.4     rdkafka
+
+[03:24:08] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group iceberg-sink
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+iceberg-sink    answers         0          109             110             1               rdkafka-18ddbf7b-e76f-4086-9519-e16b4263e730 /172.21.0.5     rdkafka
+
+===== 03:24:49
+
+[03:24:49] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group decision-service
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+decision-service vacancies       0          56              150             94              rdkafka-4de966ed-68e5-45aa-83e7-290a19b767e6 /172.21.0.4     rdkafka
+
+[03:24:59] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group iceberg-sink
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+iceberg-sink    answers         0          111             112             1               rdkafka-18ddbf7b-e76f-4086-9519-e16b4263e730 /172.21.0.5     rdkafka
+
+===== 03:25:40
+
+[03:25:40] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group decision-service
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+decision-service vacancies       0          57              150             93              rdkafka-4de966ed-68e5-45aa-83e7-290a19b767e6 /172.21.0.4     rdkafka
+
+[03:25:51] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group iceberg-sink
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+iceberg-sink    answers         0          113             114             1               rdkafka-18ddbf7b-e76f-4086-9519-e16b4263e730 /172.21.0.5     rdkafka
+
+===== 03:26:32
+
+[03:26:32] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group decision-service
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+decision-service vacancies       0          58              150             92              rdkafka-4de966ed-68e5-45aa-83e7-290a19b767e6 /172.21.0.4     rdkafka
+
+[03:26:41] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group iceberg-sink
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+iceberg-sink    answers         0          115             116             1               rdkafka-18ddbf7b-e76f-4086-9519-e16b4263e730 /172.21.0.5     rdkafka
+
+===== 03:27:22
+
+[03:27:22] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group decision-service
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+decision-service vacancies       0          59              150             91              rdkafka-4de966ed-68e5-45aa-83e7-290a19b767e6 /172.21.0.4     rdkafka
+
+[03:27:34] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group iceberg-sink
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+iceberg-sink    answers         0          117             118             1               rdkafka-18ddbf7b-e76f-4086-9519-e16b4263e730 /172.21.0.5     rdkafka
+
+===== 03:28:16
+
+[03:28:16] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group decision-service
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+decision-service vacancies       0          59              150             91              rdkafka-4de966ed-68e5-45aa-83e7-290a19b767e6 /172.21.0.4     rdkafka
+
+[03:28:26] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group iceberg-sink
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+iceberg-sink    answers         0          119             120             1               rdkafka-18ddbf7b-e76f-4086-9519-e16b4263e730 /172.21.0.5     rdkafka
+
+===== 03:29:07
+
+[03:29:07] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group decision-service
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+decision-service vacancies       0          60              150             90              rdkafka-4de966ed-68e5-45aa-83e7-290a19b767e6 /172.21.0.4     rdkafka
+
+[03:29:17] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group iceberg-sink
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+iceberg-sink    answers         0          119             120             1               rdkafka-18ddbf7b-e76f-4086-9519-e16b4263e730 /172.21.0.5     rdkafka
+
+===== 03:30:00
+
+[03:30:00] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group decision-service
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+decision-service vacancies       0          61              150             89              rdkafka-4de966ed-68e5-45aa-83e7-290a19b767e6 /172.21.0.4     rdkafka
+
+[03:30:09] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group iceberg-sink
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+iceberg-sink    answers         0          121             122             1               rdkafka-18ddbf7b-e76f-4086-9519-e16b4263e730 /172.21.0.5     rdkafka
+
+===== 03:30:49
+
+[03:30:49] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group decision-service
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+decision-service vacancies       0          62              150             88              rdkafka-4de966ed-68e5-45aa-83e7-290a19b767e6 /172.21.0.4     rdkafka
+
+[03:31:01] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group iceberg-sink
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+iceberg-sink    answers         0          123             124             1               rdkafka-18ddbf7b-e76f-4086-9519-e16b4263e730 /172.21.0.5     rdkafka
+
+===== 03:31:41
+
+[03:31:41] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group decision-service
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+decision-service vacancies       0          62              150             88              rdkafka-4de966ed-68e5-45aa-83e7-290a19b767e6 /172.21.0.4     rdkafka
+
+[03:31:52] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group iceberg-sink
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+iceberg-sink    answers         0          123             124             1               rdkafka-18ddbf7b-e76f-4086-9519-e16b4263e730 /172.21.0.5     rdkafka
+
+===== 03:32:32
+
+[03:32:32] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group decision-service
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+decision-service vacancies       0          63              150             87              rdkafka-4de966ed-68e5-45aa-83e7-290a19b767e6 /172.21.0.4     rdkafka
+
+[03:32:44] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group iceberg-sink
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+iceberg-sink    answers         0          125             126             1               rdkafka-18ddbf7b-e76f-4086-9519-e16b4263e730 /172.21.0.5     rdkafka
+
+===== 03:33:25
+
+[03:33:25] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group decision-service
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+decision-service vacancies       0          64              150             86              rdkafka-4de966ed-68e5-45aa-83e7-290a19b767e6 /172.21.0.4     rdkafka
+
+[03:33:36] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group iceberg-sink
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+iceberg-sink    answers         0          127             128             1               rdkafka-18ddbf7b-e76f-4086-9519-e16b4263e730 /172.21.0.5     rdkafka
+
+===== 03:34:15
+
+[03:34:15] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group decision-service
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+decision-service vacancies       0          64              150             86              rdkafka-4de966ed-68e5-45aa-83e7-290a19b767e6 /172.21.0.4     rdkafka
+
+[03:34:25] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group iceberg-sink
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+iceberg-sink    answers         0          127             128             1               rdkafka-18ddbf7b-e76f-4086-9519-e16b4263e730 /172.21.0.5     rdkafka
+
+===== 03:35:05
+
+[03:35:05] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group decision-service
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+decision-service vacancies       0          65              150             85              rdkafka-4de966ed-68e5-45aa-83e7-290a19b767e6 /172.21.0.4     rdkafka
+
+[03:35:16] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group iceberg-sink
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+iceberg-sink    answers         0          129             130             1               rdkafka-18ddbf7b-e76f-4086-9519-e16b4263e730 /172.21.0.5     rdkafka
+
+===== 03:35:56
+
+[03:35:56] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group decision-service
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+decision-service vacancies       0          65              150             85              rdkafka-4de966ed-68e5-45aa-83e7-290a19b767e6 /172.21.0.4     rdkafka
+
+[03:36:06] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group iceberg-sink
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+iceberg-sink    answers         0          129             132             3               rdkafka-18ddbf7b-e76f-4086-9519-e16b4263e730 /172.21.0.5     rdkafka
+
+===== 03:36:47
+
+[03:36:47] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group decision-service
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+decision-service vacancies       0          66              150             84              rdkafka-4de966ed-68e5-45aa-83e7-290a19b767e6 /172.21.0.4     rdkafka
+
+[03:36:56] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group iceberg-sink
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+iceberg-sink    answers         0          131             132             1               rdkafka-18ddbf7b-e76f-4086-9519-e16b4263e730 /172.21.0.5     rdkafka
+
+===== 03:37:36
+
+[03:37:36] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group decision-service
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+decision-service vacancies       0          67              150             83              rdkafka-4de966ed-68e5-45aa-83e7-290a19b767e6 /172.21.0.4     rdkafka
+
+[03:37:46] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group iceberg-sink
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+iceberg-sink    answers         0          133             134             1               rdkafka-18ddbf7b-e76f-4086-9519-e16b4263e730 /172.21.0.5     rdkafka
+
+===== 03:38:26
+
+[03:38:26] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group decision-service
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+decision-service vacancies       0          68              150             82              rdkafka-4de966ed-68e5-45aa-83e7-290a19b767e6 /172.21.0.4     rdkafka
+
+[03:38:37] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group iceberg-sink
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+iceberg-sink    answers         0          135             136             1               rdkafka-18ddbf7b-e76f-4086-9519-e16b4263e730 /172.21.0.5     rdkafka
+
+===== 03:39:18
+
+[03:39:18] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group decision-service
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+decision-service vacancies       0          68              150             82              rdkafka-4de966ed-68e5-45aa-83e7-290a19b767e6 /172.21.0.4     rdkafka
+
+[03:39:29] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group iceberg-sink
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+iceberg-sink    answers         0          135             136             1               rdkafka-18ddbf7b-e76f-4086-9519-e16b4263e730 /172.21.0.5     rdkafka
+
+===== 03:40:10
+
+[03:40:10] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group decision-service
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+decision-service vacancies       0          68              150             82              rdkafka-4de966ed-68e5-45aa-83e7-290a19b767e6 /172.21.0.4     rdkafka
+
+[03:40:21] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group iceberg-sink
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+iceberg-sink    answers         0          135             136             1               rdkafka-18ddbf7b-e76f-4086-9519-e16b4263e730 /172.21.0.5     rdkafka
+
+===== 03:41:02
+
+[03:41:02] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group decision-service
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+decision-service vacancies       0          69              150             81              rdkafka-4de966ed-68e5-45aa-83e7-290a19b767e6 /172.21.0.4     rdkafka
+
+[03:41:13] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group iceberg-sink
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+iceberg-sink    answers         0          137             138             1               rdkafka-18ddbf7b-e76f-4086-9519-e16b4263e730 /172.21.0.5     rdkafka
+
+===== 03:41:54
+
+[03:41:54] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group decision-service
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+decision-service vacancies       0          69              150             81              rdkafka-4de966ed-68e5-45aa-83e7-290a19b767e6 /172.21.0.4     rdkafka
+
+[03:42:04] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group iceberg-sink
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+iceberg-sink    answers         0          137             138             1               rdkafka-18ddbf7b-e76f-4086-9519-e16b4263e730 /172.21.0.5     rdkafka
+
+===== 03:42:44
+
+[03:42:44] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group decision-service
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+decision-service vacancies       0          70              150             80              rdkafka-4de966ed-68e5-45aa-83e7-290a19b767e6 /172.21.0.4     rdkafka
+
+[03:42:53] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group iceberg-sink
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+iceberg-sink    answers         0          139             140             1               rdkafka-18ddbf7b-e76f-4086-9519-e16b4263e730 /172.21.0.5     rdkafka
+
+===== 03:43:35
+
+[03:43:35] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group decision-service
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+decision-service vacancies       0          70              150             80              rdkafka-4de966ed-68e5-45aa-83e7-290a19b767e6 /172.21.0.4     rdkafka
+
+[03:43:46] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group iceberg-sink
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+iceberg-sink    answers         0          139             140             1               rdkafka-18ddbf7b-e76f-4086-9519-e16b4263e730 /172.21.0.5     rdkafka
+
+===== 03:44:27
+
+[03:44:27] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group decision-service
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+decision-service vacancies       0          71              150             79              rdkafka-4de966ed-68e5-45aa-83e7-290a19b767e6 /172.21.0.4     rdkafka
+
+[03:44:38] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group iceberg-sink
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+iceberg-sink    answers         0          141             142             1               rdkafka-18ddbf7b-e76f-4086-9519-e16b4263e730 /172.21.0.5     rdkafka
+
+===== 03:45:18
+
+[03:45:18] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group decision-service
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+decision-service vacancies       0          71              150             79              rdkafka-4de966ed-68e5-45aa-83e7-290a19b767e6 /172.21.0.4     rdkafka
+
+[03:45:27] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group iceberg-sink
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+iceberg-sink    answers         0          141             142             1               rdkafka-18ddbf7b-e76f-4086-9519-e16b4263e730 /172.21.0.5     rdkafka
+
+===== 03:46:08
+
+[03:46:08] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group decision-service
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+decision-service vacancies       0          72              150             78              rdkafka-4de966ed-68e5-45aa-83e7-290a19b767e6 /172.21.0.4     rdkafka
+
+[03:46:17] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group iceberg-sink
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+iceberg-sink    answers         0          143             144             1               rdkafka-18ddbf7b-e76f-4086-9519-e16b4263e730 /172.21.0.5     rdkafka
+
+===== 03:46:57
+
+[03:46:57] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group decision-service
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+decision-service vacancies       0          72              150             78              rdkafka-4de966ed-68e5-45aa-83e7-290a19b767e6 /172.21.0.4     rdkafka
+
+[03:47:07] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group iceberg-sink
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+iceberg-sink    answers         0          143             144             1               rdkafka-18ddbf7b-e76f-4086-9519-e16b4263e730 /172.21.0.5     rdkafka
+
+===== 03:47:44
+
+[03:47:44] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group decision-service
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+decision-service vacancies       0          73              150             77              rdkafka-4de966ed-68e5-45aa-83e7-290a19b767e6 /172.21.0.4     rdkafka
+
+[03:47:52] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group iceberg-sink
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+iceberg-sink    answers         0          145             146             1               rdkafka-18ddbf7b-e76f-4086-9519-e16b4263e730 /172.21.0.5     rdkafka
+
+===== 03:48:31
+
+[03:48:31] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group decision-service
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+decision-service vacancies       0          74              150             76              rdkafka-4de966ed-68e5-45aa-83e7-290a19b767e6 /172.21.0.4     rdkafka
+
+[03:48:40] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group iceberg-sink
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+iceberg-sink    answers         0          147             148             1               rdkafka-18ddbf7b-e76f-4086-9519-e16b4263e730 /172.21.0.5     rdkafka
+
+===== 03:49:20
+
+[03:49:20] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group decision-service
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+decision-service vacancies       0          75              150             75              rdkafka-4de966ed-68e5-45aa-83e7-290a19b767e6 /172.21.0.4     rdkafka
+
+[03:49:29] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group iceberg-sink
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+iceberg-sink    answers         0          149             150             1               rdkafka-18ddbf7b-e76f-4086-9519-e16b4263e730 /172.21.0.5     rdkafka
+
+===== 03:50:09
+
+[03:50:09] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group decision-service
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+decision-service vacancies       0          75              150             75              rdkafka-4de966ed-68e5-45aa-83e7-290a19b767e6 /172.21.0.4     rdkafka
+
+[03:50:13] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group iceberg-sink
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+iceberg-sink    answers         0          149             150             1               rdkafka-18ddbf7b-e76f-4086-9519-e16b4263e730 /172.21.0.5     rdkafka
+
+===== 03:50:47
+
+[03:50:47] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group decision-service
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID     HOST            CLIENT-ID
+decision-service vacancies       0          75              150             75              -               -               -
+
+Consumer group 'decision-service' has no active members.
+
+[03:50:51] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group iceberg-sink
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+iceberg-sink    answers         0          149             150             1               rdkafka-18ddbf7b-e76f-4086-9519-e16b4263e730 /172.21.0.5     rdkafka
+
+===== 03:51:25
+
+[03:51:25] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group decision-service
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID     HOST            CLIENT-ID
+decision-service vacancies       0          75              150             75              -               -               -
+
+Consumer group 'decision-service' has no active members.
+
+[03:51:28] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group iceberg-sink
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+iceberg-sink    answers         0          149             150             1               rdkafka-18ddbf7b-e76f-4086-9519-e16b4263e730 /172.21.0.5     rdkafka
+
+===== 03:52:02
+
+[03:52:02] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group decision-service
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+decision-service vacancies       0          75              150             75              rdkafka-5980430e-332a-4450-a4c5-e9e79f8b387f /172.21.0.4     rdkafka
+
+[03:52:11] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group iceberg-sink
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+iceberg-sink    answers         0          149             150             1               rdkafka-18ddbf7b-e76f-4086-9519-e16b4263e730 /172.21.0.5     rdkafka
+
+===== 03:52:50
+
+[03:52:50] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group decision-service
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+decision-service vacancies       0          75              150             75              rdkafka-5980430e-332a-4450-a4c5-e9e79f8b387f /172.21.0.4     rdkafka
+
+[03:53:00] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group iceberg-sink
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+iceberg-sink    answers         0          149             152             3               rdkafka-18ddbf7b-e76f-4086-9519-e16b4263e730 /172.21.0.5     rdkafka
+
+===== 03:53:38
+
+[03:53:38] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group decision-service
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+decision-service vacancies       0          77              150             73              rdkafka-5980430e-332a-4450-a4c5-e9e79f8b387f /172.21.0.4     rdkafka
+
+[03:53:45] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group iceberg-sink
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+iceberg-sink    answers         0          153             154             1               rdkafka-18ddbf7b-e76f-4086-9519-e16b4263e730 /172.21.0.5     rdkafka
+
+===== 03:54:21
+
+[03:54:21] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group decision-service
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+decision-service vacancies       0          79              150             71              rdkafka-5980430e-332a-4450-a4c5-e9e79f8b387f /172.21.0.4     rdkafka
+
+[03:54:29] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group iceberg-sink
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+iceberg-sink    answers         0          157             158             1               rdkafka-18ddbf7b-e76f-4086-9519-e16b4263e730 /172.21.0.5     rdkafka
+
+===== 03:55:06
+
+[03:55:06] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group decision-service
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+decision-service vacancies       0          80              150             70              rdkafka-5980430e-332a-4450-a4c5-e9e79f8b387f /172.21.0.4     rdkafka
+
+[03:55:14] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group iceberg-sink
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+iceberg-sink    answers         0          159             160             1               rdkafka-18ddbf7b-e76f-4086-9519-e16b4263e730 /172.21.0.5     rdkafka
+
+===== 03:55:52
+
+[03:55:52] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group decision-service
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+decision-service vacancies       0          81              150             69              rdkafka-5980430e-332a-4450-a4c5-e9e79f8b387f /172.21.0.4     rdkafka
+
+[03:56:00] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group iceberg-sink
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+iceberg-sink    answers         0          161             162             1               rdkafka-18ddbf7b-e76f-4086-9519-e16b4263e730 /172.21.0.5     rdkafka
+
+===== 03:56:37
+
+[03:56:37] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group decision-service
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+decision-service vacancies       0          82              150             68              rdkafka-5980430e-332a-4450-a4c5-e9e79f8b387f /172.21.0.4     rdkafka
+
+[03:56:44] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group iceberg-sink
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+iceberg-sink    answers         0          163             164             1               rdkafka-18ddbf7b-e76f-4086-9519-e16b4263e730 /172.21.0.5     rdkafka
+
+===== 03:57:21
+
+[03:57:21] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group decision-service
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+decision-service vacancies       0          83              150             67              rdkafka-5980430e-332a-4450-a4c5-e9e79f8b387f /172.21.0.4     rdkafka
+
+[03:57:28] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group iceberg-sink
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+iceberg-sink    answers         0          165             166             1               rdkafka-18ddbf7b-e76f-4086-9519-e16b4263e730 /172.21.0.5     rdkafka
+
+===== 03:58:06
+
+[03:58:06] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group decision-service
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+decision-service vacancies       0          83              150             67              rdkafka-5980430e-332a-4450-a4c5-e9e79f8b387f /172.21.0.4     rdkafka
+
+[03:58:14] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group iceberg-sink
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+iceberg-sink    answers         0          165             166             1               rdkafka-18ddbf7b-e76f-4086-9519-e16b4263e730 /172.21.0.5     rdkafka
+
+===== 03:58:51
+
+[03:58:51] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group decision-service
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+decision-service vacancies       0          84              150             66              rdkafka-5980430e-332a-4450-a4c5-e9e79f8b387f /172.21.0.4     rdkafka
+
+[03:59:00] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group iceberg-sink
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+iceberg-sink    answers         0          167             168             1               rdkafka-18ddbf7b-e76f-4086-9519-e16b4263e730 /172.21.0.5     rdkafka
+
+===== 03:59:37
+
+[03:59:37] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group decision-service
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+decision-service vacancies       0          84              150             66              rdkafka-5980430e-332a-4450-a4c5-e9e79f8b387f /172.21.0.4     rdkafka
+
+[03:59:45] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group iceberg-sink
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+iceberg-sink    answers         0          167             170             3               rdkafka-18ddbf7b-e76f-4086-9519-e16b4263e730 /172.21.0.5     rdkafka
+
+===== 04:00:25
+
+[04:00:25] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group decision-service
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+decision-service vacancies       0          85              150             65              rdkafka-5980430e-332a-4450-a4c5-e9e79f8b387f /172.21.0.4     rdkafka
+
+[04:00:33] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group iceberg-sink
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+iceberg-sink    answers         0          169             172             3               rdkafka-18ddbf7b-e76f-4086-9519-e16b4263e730 /172.21.0.5     rdkafka
+
+===== 04:01:16
+
+[04:01:16] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group decision-service
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+decision-service vacancies       0          86              150             64              rdkafka-5980430e-332a-4450-a4c5-e9e79f8b387f /172.21.0.4     rdkafka
+
+[04:01:25] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group iceberg-sink
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+iceberg-sink    answers         0          171             172             1               rdkafka-18ddbf7b-e76f-4086-9519-e16b4263e730 /172.21.0.5     rdkafka
+
+===== 04:02:04
+
+[04:02:04] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group decision-service
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+decision-service vacancies       0          86              150             64              rdkafka-5980430e-332a-4450-a4c5-e9e79f8b387f /172.21.0.4     rdkafka
+
+[04:02:11] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group iceberg-sink
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+iceberg-sink    answers         0          173             174             1               rdkafka-18ddbf7b-e76f-4086-9519-e16b4263e730 /172.21.0.5     rdkafka
+
+===== 04:02:49
+
+[04:02:49] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group decision-service
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+decision-service vacancies       0          87              150             63              rdkafka-5980430e-332a-4450-a4c5-e9e79f8b387f /172.21.0.4     rdkafka
+
+[04:02:57] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group iceberg-sink
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+iceberg-sink    answers         0          173             174             1               rdkafka-18ddbf7b-e76f-4086-9519-e16b4263e730 /172.21.0.5     rdkafka
+
+===== 04:03:36
+
+[04:03:36] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group decision-service
+
+===== 04:03:44
+
+[04:03:44] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group decision-service
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+decision-service vacancies       0          88              150             62              rdkafka-5980430e-332a-4450-a4c5-e9e79f8b387f /172.21.0.4     rdkafka
+
+[04:03:48] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group iceberg-sink
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+decision-service vacancies       0          88              150             62              rdkafka-5980430e-332a-4450-a4c5-e9e79f8b387f /172.21.0.4     rdkafka
+
+[04:03:56] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group iceberg-sink
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+iceberg-sink    answers         0          175             176             1               rdkafka-18ddbf7b-e76f-4086-9519-e16b4263e730 /172.21.0.5     rdkafka
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+iceberg-sink    answers         0          175             176             1               rdkafka-18ddbf7b-e76f-4086-9519-e16b4263e730 /172.21.0.5     rdkafka
+
+===== 04:04:30
+
+[04:04:30] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group decision-service
+
+===== 04:04:36
+
+[04:04:36] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group decision-service
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+decision-service vacancies       0          89              150             61              rdkafka-5980430e-332a-4450-a4c5-e9e79f8b387f /172.21.0.4     rdkafka
+
+[04:04:38] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group iceberg-sink
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+decision-service vacancies       0          89              150             61              rdkafka-5980430e-332a-4450-a4c5-e9e79f8b387f /172.21.0.4     rdkafka
+
+[04:04:47] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group iceberg-sink
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+iceberg-sink    answers         0          177             178             1               rdkafka-18ddbf7b-e76f-4086-9519-e16b4263e730 /172.21.0.5     rdkafka
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+iceberg-sink    answers         0          177             178             1               rdkafka-18ddbf7b-e76f-4086-9519-e16b4263e730 /172.21.0.5     rdkafka
+
+===== 04:05:20
+
+[04:05:20] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group decision-service
+
+===== 04:05:27
+
+[04:05:27] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group decision-service
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+decision-service vacancies       0          90              150             60              rdkafka-5980430e-332a-4450-a4c5-e9e79f8b387f /172.21.0.4     rdkafka
+
+[04:05:27] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group iceberg-sink
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+decision-service vacancies       0          90              150             60              rdkafka-5980430e-332a-4450-a4c5-e9e79f8b387f /172.21.0.4     rdkafka
+
+[04:05:39] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group iceberg-sink
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+iceberg-sink    answers         0          179             180             1               rdkafka-18ddbf7b-e76f-4086-9519-e16b4263e730 /172.21.0.5     rdkafka
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+iceberg-sink    answers         0          179             180             1               rdkafka-18ddbf7b-e76f-4086-9519-e16b4263e730 /172.21.0.5     rdkafka
+
+===== 04:06:10
+
+[04:06:10] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group decision-service
+
+===== 04:06:18
+
+[04:06:18] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group decision-service
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+decision-service vacancies       0          91              150             59              rdkafka-5980430e-332a-4450-a4c5-e9e79f8b387f /172.21.0.4     rdkafka
+
+[04:06:19] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group iceberg-sink
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+decision-service vacancies       0          91              150             59              rdkafka-5980430e-332a-4450-a4c5-e9e79f8b387f /172.21.0.4     rdkafka
+
+[04:06:27] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group iceberg-sink
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+iceberg-sink    answers         0          181             182             1               rdkafka-18ddbf7b-e76f-4086-9519-e16b4263e730 /172.21.0.5     rdkafka
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+iceberg-sink    answers         0          181             182             1               rdkafka-18ddbf7b-e76f-4086-9519-e16b4263e730 /172.21.0.5     rdkafka
+
+===== 04:07:05
+
+[04:07:05] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group decision-service
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+decision-service vacancies       0          92              150             58              rdkafka-5980430e-332a-4450-a4c5-e9e79f8b387f /172.21.0.4     rdkafka
+
+[04:07:14] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group iceberg-sink
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+iceberg-sink    answers         0          183             184             1               rdkafka-18ddbf7b-e76f-4086-9519-e16b4263e730 /172.21.0.5     rdkafka
+
+===== 04:07:51
+
+[04:07:51] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group decision-service
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+decision-service vacancies       0          92              150             58              rdkafka-5980430e-332a-4450-a4c5-e9e79f8b387f /172.21.0.4     rdkafka
+
+[04:07:58] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group iceberg-sink
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+iceberg-sink    answers         0          183             184             1               rdkafka-18ddbf7b-e76f-4086-9519-e16b4263e730 /172.21.0.5     rdkafka
+
+===== 04:08:36
+
+[04:08:36] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group decision-service
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+decision-service vacancies       0          93              150             57              rdkafka-5980430e-332a-4450-a4c5-e9e79f8b387f /172.21.0.4     rdkafka
+
+[04:08:45] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group iceberg-sink
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+iceberg-sink    answers         0          185             186             1               rdkafka-18ddbf7b-e76f-4086-9519-e16b4263e730 /172.21.0.5     rdkafka
+
+===== 04:09:24
+
+[04:09:24] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group decision-service
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+decision-service vacancies       0          94              150             56              rdkafka-5980430e-332a-4450-a4c5-e9e79f8b387f /172.21.0.4     rdkafka
+
+[04:09:33] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group iceberg-sink
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+iceberg-sink    answers         0          187             188             1               rdkafka-18ddbf7b-e76f-4086-9519-e16b4263e730 /172.21.0.5     rdkafka
+
+===== 04:10:12
+
+[04:10:12] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group decision-service
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+decision-service vacancies       0          94              150             56              rdkafka-5980430e-332a-4450-a4c5-e9e79f8b387f /172.21.0.4     rdkafka
+
+[04:10:20] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group iceberg-sink
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+iceberg-sink    answers         0          187             188             1               rdkafka-18ddbf7b-e76f-4086-9519-e16b4263e730 /172.21.0.5     rdkafka
+
+===== 04:10:57
+
+[04:10:57] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group decision-service
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+decision-service vacancies       0          95              150             55              rdkafka-5980430e-332a-4450-a4c5-e9e79f8b387f /172.21.0.4     rdkafka
+
+[04:11:05] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group iceberg-sink
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+iceberg-sink    answers         0          189             190             1               rdkafka-18ddbf7b-e76f-4086-9519-e16b4263e730 /172.21.0.5     rdkafka
+
+===== 04:11:42
+
+[04:11:42] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group decision-service
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+decision-service vacancies       0          96              150             54              rdkafka-5980430e-332a-4450-a4c5-e9e79f8b387f /172.21.0.4     rdkafka
+
+[04:11:50] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group iceberg-sink
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+iceberg-sink    answers         0          191             192             1               rdkafka-18ddbf7b-e76f-4086-9519-e16b4263e730 /172.21.0.5     rdkafka
+
+===== 04:12:27
+
+[04:12:27] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group decision-service
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+decision-service vacancies       0          97              150             53              rdkafka-5980430e-332a-4450-a4c5-e9e79f8b387f /172.21.0.4     rdkafka
+
+[04:12:34] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group iceberg-sink
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+iceberg-sink    answers         0          193             194             1               rdkafka-18ddbf7b-e76f-4086-9519-e16b4263e730 /172.21.0.5     rdkafka
+
+===== 04:13:11
+
+[04:13:11] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group decision-service
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+decision-service vacancies       0          98              150             52              rdkafka-5980430e-332a-4450-a4c5-e9e79f8b387f /172.21.0.4     rdkafka
+
+[04:13:20] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group iceberg-sink
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+iceberg-sink    answers         0          195             196             1               rdkafka-18ddbf7b-e76f-4086-9519-e16b4263e730 /172.21.0.5     rdkafka
+
+===== 04:13:58
+
+[04:13:58] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group decision-service
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+decision-service vacancies       0          98              150             52              rdkafka-5980430e-332a-4450-a4c5-e9e79f8b387f /172.21.0.4     rdkafka
+
+[04:14:06] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group iceberg-sink
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+iceberg-sink    answers         0          195             198             3               rdkafka-18ddbf7b-e76f-4086-9519-e16b4263e730 /172.21.0.5     rdkafka
+
+===== 04:14:44
+
+[04:14:44] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group decision-service
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+decision-service vacancies       0          99              150             51              rdkafka-5980430e-332a-4450-a4c5-e9e79f8b387f /172.21.0.4     rdkafka
+
+[04:14:53] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group iceberg-sink
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+iceberg-sink    answers         0          197             198             1               rdkafka-18ddbf7b-e76f-4086-9519-e16b4263e730 /172.21.0.5     rdkafka
+
+===== 04:15:30
+
+[04:15:30] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group decision-service
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+decision-service vacancies       0          100             150             50              rdkafka-5980430e-332a-4450-a4c5-e9e79f8b387f /172.21.0.4     rdkafka
+
+[04:15:37] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group iceberg-sink
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+iceberg-sink    answers         0          199             200             1               rdkafka-18ddbf7b-e76f-4086-9519-e16b4263e730 /172.21.0.5     rdkafka
+
+===== 04:16:14
+
+[04:16:14] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group decision-service
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+decision-service vacancies       0          101             150             49              rdkafka-5980430e-332a-4450-a4c5-e9e79f8b387f /172.21.0.4     rdkafka
+
+[04:16:23] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group iceberg-sink
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+iceberg-sink    answers         0          201             202             1               rdkafka-18ddbf7b-e76f-4086-9519-e16b4263e730 /172.21.0.5     rdkafka
+
+===== 04:17:00
+
+[04:17:00] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group decision-service
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+decision-service vacancies       0          102             150             48              rdkafka-5980430e-332a-4450-a4c5-e9e79f8b387f /172.21.0.4     rdkafka
+
+[04:17:08] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group iceberg-sink
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+iceberg-sink    answers         0          203             204             1               rdkafka-18ddbf7b-e76f-4086-9519-e16b4263e730 /172.21.0.5     rdkafka
+
+===== 04:17:46
+
+[04:17:46] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group decision-service
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+decision-service vacancies       0          103             150             47              rdkafka-5980430e-332a-4450-a4c5-e9e79f8b387f /172.21.0.4     rdkafka
+
+[04:17:54] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group iceberg-sink
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+iceberg-sink    answers         0          205             206             1               rdkafka-18ddbf7b-e76f-4086-9519-e16b4263e730 /172.21.0.5     rdkafka
+
+===== 04:18:31
+
+[04:18:31] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group decision-service
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+decision-service vacancies       0          103             150             47              rdkafka-5980430e-332a-4450-a4c5-e9e79f8b387f /172.21.0.4     rdkafka
+
+[04:18:37] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group iceberg-sink
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+iceberg-sink    answers         0          205             206             1               rdkafka-18ddbf7b-e76f-4086-9519-e16b4263e730 /172.21.0.5     rdkafka
+
+===== 04:19:15
+
+[04:19:15] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group decision-service
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+decision-service vacancies       0          104             150             46              rdkafka-5980430e-332a-4450-a4c5-e9e79f8b387f /172.21.0.4     rdkafka
+
+[04:19:23] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group iceberg-sink
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+iceberg-sink    answers         0          207             208             1               rdkafka-18ddbf7b-e76f-4086-9519-e16b4263e730 /172.21.0.5     rdkafka
+
+===== 04:20:00
+
+[04:20:00] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group decision-service
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+decision-service vacancies       0          105             150             45              rdkafka-5980430e-332a-4450-a4c5-e9e79f8b387f /172.21.0.4     rdkafka
+
+[04:20:07] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group iceberg-sink
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+iceberg-sink    answers         0          209             210             1               rdkafka-18ddbf7b-e76f-4086-9519-e16b4263e730 /172.21.0.5     rdkafka
+
+===== 04:20:46
+
+[04:20:46] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group decision-service
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+decision-service vacancies       0          107             150             43              rdkafka-5980430e-332a-4450-a4c5-e9e79f8b387f /172.21.0.4     rdkafka
+
+[04:20:53] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group iceberg-sink
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+iceberg-sink    answers         0          213             214             1               rdkafka-18ddbf7b-e76f-4086-9519-e16b4263e730 /172.21.0.5     rdkafka
+
+===== 04:21:31
+
+[04:21:31] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group decision-service
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+decision-service vacancies       0          107             150             43              rdkafka-5980430e-332a-4450-a4c5-e9e79f8b387f /172.21.0.4     rdkafka
+
+[04:21:38] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group iceberg-sink
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+iceberg-sink    answers         0          213             214             1               rdkafka-18ddbf7b-e76f-4086-9519-e16b4263e730 /172.21.0.5     rdkafka
+
+===== 04:22:16
+
+[04:22:16] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group decision-service
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+decision-service vacancies       0          108             150             42              rdkafka-5980430e-332a-4450-a4c5-e9e79f8b387f /172.21.0.4     rdkafka
+
+[04:22:22] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group iceberg-sink
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+iceberg-sink    answers         0          217             218             1               rdkafka-18ddbf7b-e76f-4086-9519-e16b4263e730 /172.21.0.5     rdkafka
+
+===== 04:23:00
+
+[04:23:00] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group decision-service
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+decision-service vacancies       0          109             150             41              rdkafka-5980430e-332a-4450-a4c5-e9e79f8b387f /172.21.0.4     rdkafka
+
+[04:23:08] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group iceberg-sink
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+iceberg-sink    answers         0          217             218             1               rdkafka-18ddbf7b-e76f-4086-9519-e16b4263e730 /172.21.0.5     rdkafka
+
+===== 04:23:45
+
+[04:23:45] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group decision-service
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+decision-service vacancies       0          110             150             40              rdkafka-5980430e-332a-4450-a4c5-e9e79f8b387f /172.21.0.4     rdkafka
+
+[04:23:51] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group iceberg-sink
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+iceberg-sink    answers         0          219             220             1               rdkafka-18ddbf7b-e76f-4086-9519-e16b4263e730 /172.21.0.5     rdkafka
+
+===== 04:24:30
+
+[04:24:30] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group decision-service
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+decision-service vacancies       0          112             150             38              rdkafka-5980430e-332a-4450-a4c5-e9e79f8b387f /172.21.0.4     rdkafka
+
+[04:24:38] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group iceberg-sink
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+iceberg-sink    answers         0          223             224             1               rdkafka-18ddbf7b-e76f-4086-9519-e16b4263e730 /172.21.0.5     rdkafka
+
+===== 04:25:16
+
+[04:25:16] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group decision-service
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+decision-service vacancies       0          113             150             37              rdkafka-5980430e-332a-4450-a4c5-e9e79f8b387f /172.21.0.4     rdkafka
+
+[04:25:23] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group iceberg-sink
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+iceberg-sink    answers         0          225             226             1               rdkafka-18ddbf7b-e76f-4086-9519-e16b4263e730 /172.21.0.5     rdkafka
+
+===== 04:26:01
+
+[04:26:01] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group decision-service
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+decision-service vacancies       0          114             150             36              rdkafka-5980430e-332a-4450-a4c5-e9e79f8b387f /172.21.0.4     rdkafka
+
+[04:26:10] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group iceberg-sink
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+iceberg-sink    answers         0          227             228             1               rdkafka-18ddbf7b-e76f-4086-9519-e16b4263e730 /172.21.0.5     rdkafka
+
+===== 04:26:47
+
+[04:26:47] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group decision-service
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+decision-service vacancies       0          114             150             36              rdkafka-5980430e-332a-4450-a4c5-e9e79f8b387f /172.21.0.4     rdkafka
+
+[04:26:55] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group iceberg-sink
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+iceberg-sink    answers         0          227             228             1               rdkafka-18ddbf7b-e76f-4086-9519-e16b4263e730 /172.21.0.5     rdkafka
+
+===== 04:27:33
+
+[04:27:33] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group decision-service
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+decision-service vacancies       0          115             150             35              rdkafka-5980430e-332a-4450-a4c5-e9e79f8b387f /172.21.0.4     rdkafka
+
+[04:27:42] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group iceberg-sink
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+iceberg-sink    answers         0          229             230             1               rdkafka-18ddbf7b-e76f-4086-9519-e16b4263e730 /172.21.0.5     rdkafka
+
+===== 04:28:19
+
+[04:28:19] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group decision-service
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+decision-service vacancies       0          116             150             34              rdkafka-5980430e-332a-4450-a4c5-e9e79f8b387f /172.21.0.4     rdkafka
+
+[04:28:27] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group iceberg-sink
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+iceberg-sink    answers         0          231             232             1               rdkafka-18ddbf7b-e76f-4086-9519-e16b4263e730 /172.21.0.5     rdkafka
+
+===== 04:29:05
+
+[04:29:05] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group decision-service
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+decision-service vacancies       0          117             150             33              rdkafka-5980430e-332a-4450-a4c5-e9e79f8b387f /172.21.0.4     rdkafka
+
+[04:29:14] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group iceberg-sink
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+iceberg-sink    answers         0          233             234             1               rdkafka-18ddbf7b-e76f-4086-9519-e16b4263e730 /172.21.0.5     rdkafka
+
+===== 04:29:55
+
+[04:29:55] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group decision-service
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+decision-service vacancies       0          117             150             33              rdkafka-5980430e-332a-4450-a4c5-e9e79f8b387f /172.21.0.4     rdkafka
+
+[04:30:03] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group iceberg-sink
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+iceberg-sink    answers         0          233             234             1               rdkafka-18ddbf7b-e76f-4086-9519-e16b4263e730 /172.21.0.5     rdkafka
+
+===== 04:30:40
+
+[04:30:40] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group decision-service
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+decision-service vacancies       0          118             150             32              rdkafka-5980430e-332a-4450-a4c5-e9e79f8b387f /172.21.0.4     rdkafka
+
+[04:30:48] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group iceberg-sink
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+iceberg-sink    answers         0          235             236             1               rdkafka-18ddbf7b-e76f-4086-9519-e16b4263e730 /172.21.0.5     rdkafka
+
+===== 04:31:27
+
+[04:31:27] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group decision-service
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+decision-service vacancies       0          118             150             32              rdkafka-5980430e-332a-4450-a4c5-e9e79f8b387f /172.21.0.4     rdkafka
+
+[04:31:34] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group iceberg-sink
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+iceberg-sink    answers         0          235             238             3               rdkafka-18ddbf7b-e76f-4086-9519-e16b4263e730 /172.21.0.5     rdkafka
+
+===== 04:32:12
+
+[04:32:12] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group decision-service
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+decision-service vacancies       0          119             150             31              rdkafka-5980430e-332a-4450-a4c5-e9e79f8b387f /172.21.0.4     rdkafka
+
+[04:32:19] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group iceberg-sink
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+iceberg-sink    answers         0          237             238             1               rdkafka-18ddbf7b-e76f-4086-9519-e16b4263e730 /172.21.0.5     rdkafka
+
+===== 04:32:57
+
+[04:32:57] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group decision-service
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+decision-service vacancies       0          120             150             30              rdkafka-5980430e-332a-4450-a4c5-e9e79f8b387f /172.21.0.4     rdkafka
+
+[04:33:04] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group iceberg-sink
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+iceberg-sink    answers         0          239             240             1               rdkafka-18ddbf7b-e76f-4086-9519-e16b4263e730 /172.21.0.5     rdkafka
+
+===== 04:33:41
+
+[04:33:41] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group decision-service
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+decision-service vacancies       0          121             150             29              rdkafka-5980430e-332a-4450-a4c5-e9e79f8b387f /172.21.0.4     rdkafka
+
+[04:33:48] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group iceberg-sink
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+iceberg-sink    answers         0          241             242             1               rdkafka-18ddbf7b-e76f-4086-9519-e16b4263e730 /172.21.0.5     rdkafka
+
+===== 04:34:25
+
+[04:34:25] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group decision-service
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+decision-service vacancies       0          122             150             28              rdkafka-5980430e-332a-4450-a4c5-e9e79f8b387f /172.21.0.4     rdkafka
+
+[04:34:33] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group iceberg-sink
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+iceberg-sink    answers         0          243             244             1               rdkafka-18ddbf7b-e76f-4086-9519-e16b4263e730 /172.21.0.5     rdkafka
+
+===== 04:35:11
+
+[04:35:11] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group decision-service
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+decision-service vacancies       0          123             150             27              rdkafka-5980430e-332a-4450-a4c5-e9e79f8b387f /172.21.0.4     rdkafka
+
+[04:35:18] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group iceberg-sink
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+iceberg-sink    answers         0          245             246             1               rdkafka-18ddbf7b-e76f-4086-9519-e16b4263e730 /172.21.0.5     rdkafka
+
+===== 04:35:57
+
+[04:35:57] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group decision-service
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+decision-service vacancies       0          123             150             27              rdkafka-5980430e-332a-4450-a4c5-e9e79f8b387f /172.21.0.4     rdkafka
+
+[04:36:06] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group iceberg-sink
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+iceberg-sink    answers         0          247             248             1               rdkafka-18ddbf7b-e76f-4086-9519-e16b4263e730 /172.21.0.5     rdkafka
+
+===== 04:36:42
+
+[04:36:42] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group decision-service
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+decision-service vacancies       0          124             150             26              rdkafka-5980430e-332a-4450-a4c5-e9e79f8b387f /172.21.0.4     rdkafka
+
+[04:36:50] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group iceberg-sink
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+iceberg-sink    answers         0          247             248             1               rdkafka-18ddbf7b-e76f-4086-9519-e16b4263e730 /172.21.0.5     rdkafka
+
+===== 04:37:28
+
+[04:37:28] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group decision-service
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+decision-service vacancies       0          125             150             25              rdkafka-5980430e-332a-4450-a4c5-e9e79f8b387f /172.21.0.4     rdkafka
+
+[04:37:36] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group iceberg-sink
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+iceberg-sink    answers         0          249             250             1               rdkafka-18ddbf7b-e76f-4086-9519-e16b4263e730 /172.21.0.5     rdkafka
+
+===== 04:38:13
+
+[04:38:13] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group decision-service
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+decision-service vacancies       0          126             150             24              rdkafka-5980430e-332a-4450-a4c5-e9e79f8b387f /172.21.0.4     rdkafka
+
+[04:38:20] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group iceberg-sink
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+iceberg-sink    answers         0          251             252             1               rdkafka-18ddbf7b-e76f-4086-9519-e16b4263e730 /172.21.0.5     rdkafka
+
+===== 04:38:58
+
+[04:38:58] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group decision-service
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+decision-service vacancies       0          127             150             23              rdkafka-5980430e-332a-4450-a4c5-e9e79f8b387f /172.21.0.4     rdkafka
+
+[04:39:07] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group iceberg-sink
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+iceberg-sink    answers         0          253             254             1               rdkafka-18ddbf7b-e76f-4086-9519-e16b4263e730 /172.21.0.5     rdkafka
+
+===== 04:39:43
+
+[04:39:43] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group decision-service
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+decision-service vacancies       0          127             150             23              rdkafka-5980430e-332a-4450-a4c5-e9e79f8b387f /172.21.0.4     rdkafka
+
+[04:39:50] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group iceberg-sink
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+iceberg-sink    answers         0          253             254             1               rdkafka-18ddbf7b-e76f-4086-9519-e16b4263e730 /172.21.0.5     rdkafka
+
+===== 04:40:29
+
+[04:40:29] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group decision-service
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+decision-service vacancies       0          128             150             22              rdkafka-5980430e-332a-4450-a4c5-e9e79f8b387f /172.21.0.4     rdkafka
+
+[04:40:36] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group iceberg-sink
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+iceberg-sink    answers         0          255             256             1               rdkafka-18ddbf7b-e76f-4086-9519-e16b4263e730 /172.21.0.5     rdkafka
+
+===== 04:41:13
+
+[04:41:13] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group decision-service
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+decision-service vacancies       0          129             150             21              rdkafka-5980430e-332a-4450-a4c5-e9e79f8b387f /172.21.0.4     rdkafka
+
+[04:41:21] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group iceberg-sink
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+iceberg-sink    answers         0          257             258             1               rdkafka-18ddbf7b-e76f-4086-9519-e16b4263e730 /172.21.0.5     rdkafka
+
+===== 04:42:00
+
+[04:42:00] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group decision-service
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+decision-service vacancies       0          130             150             20              rdkafka-5980430e-332a-4450-a4c5-e9e79f8b387f /172.21.0.4     rdkafka
+
+[04:42:08] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group iceberg-sink
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+iceberg-sink    answers         0          259             260             1               rdkafka-18ddbf7b-e76f-4086-9519-e16b4263e730 /172.21.0.5     rdkafka
+
+===== 04:42:46
+
+[04:42:46] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group decision-service
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+decision-service vacancies       0          130             150             20              rdkafka-5980430e-332a-4450-a4c5-e9e79f8b387f /172.21.0.4     rdkafka
+
+[04:42:54] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group iceberg-sink
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+iceberg-sink    answers         0          259             260             1               rdkafka-18ddbf7b-e76f-4086-9519-e16b4263e730 /172.21.0.5     rdkafka
+
+===== 04:43:32
+
+[04:43:32] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group decision-service
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+decision-service vacancies       0          131             150             19              rdkafka-5980430e-332a-4450-a4c5-e9e79f8b387f /172.21.0.4     rdkafka
+
+[04:43:41] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group iceberg-sink
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+iceberg-sink    answers         0          261             262             1               rdkafka-18ddbf7b-e76f-4086-9519-e16b4263e730 /172.21.0.5     rdkafka
+
+===== 04:44:21
+
+[04:44:21] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group decision-service
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+decision-service vacancies       0          131             150             19              rdkafka-5980430e-332a-4450-a4c5-e9e79f8b387f /172.21.0.4     rdkafka
+
+[04:44:31] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group iceberg-sink
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+iceberg-sink    answers         0          261             262             1               rdkafka-18ddbf7b-e76f-4086-9519-e16b4263e730 /172.21.0.5     rdkafka
+
+===== 04:45:09
+
+[04:45:09] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group decision-service
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+decision-service vacancies       0          132             150             18              rdkafka-5980430e-332a-4450-a4c5-e9e79f8b387f /172.21.0.4     rdkafka
+
+[04:45:17] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group iceberg-sink
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+iceberg-sink    answers         0          263             264             1               rdkafka-18ddbf7b-e76f-4086-9519-e16b4263e730 /172.21.0.5     rdkafka
+
+===== 04:45:55
+
+[04:45:55] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group decision-service
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+decision-service vacancies       0          133             150             17              rdkafka-5980430e-332a-4450-a4c5-e9e79f8b387f /172.21.0.4     rdkafka
+
+[04:46:03] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group iceberg-sink
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+iceberg-sink    answers         0          265             266             1               rdkafka-18ddbf7b-e76f-4086-9519-e16b4263e730 /172.21.0.5     rdkafka
+
+===== 04:46:39
+
+[04:46:39] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group decision-service
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+decision-service vacancies       0          134             150             16              rdkafka-5980430e-332a-4450-a4c5-e9e79f8b387f /172.21.0.4     rdkafka
+
+[04:46:46] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group iceberg-sink
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+iceberg-sink    answers         0          267             268             1               rdkafka-18ddbf7b-e76f-4086-9519-e16b4263e730 /172.21.0.5     rdkafka
+
+===== 04:47:25
+
+[04:47:25] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group decision-service
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+decision-service vacancies       0          134             150             16              rdkafka-5980430e-332a-4450-a4c5-e9e79f8b387f /172.21.0.4     rdkafka
+
+[04:47:32] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group iceberg-sink
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+iceberg-sink    answers         0          267             270             3               rdkafka-18ddbf7b-e76f-4086-9519-e16b4263e730 /172.21.0.5     rdkafka
+
+===== 04:48:09
+
+[04:48:09] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group decision-service
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+decision-service vacancies       0          135             150             15              rdkafka-5980430e-332a-4450-a4c5-e9e79f8b387f /172.21.0.4     rdkafka
+
+[04:48:16] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group iceberg-sink
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+iceberg-sink    answers         0          269             272             3               rdkafka-18ddbf7b-e76f-4086-9519-e16b4263e730 /172.21.0.5     rdkafka
+
+===== 04:48:55
+
+[04:48:55] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group decision-service
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+decision-service vacancies       0          136             150             14              rdkafka-5980430e-332a-4450-a4c5-e9e79f8b387f /172.21.0.4     rdkafka
+
+[04:49:03] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group iceberg-sink
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+iceberg-sink    answers         0          271             272             1               rdkafka-18ddbf7b-e76f-4086-9519-e16b4263e730 /172.21.0.5     rdkafka
+
+===== 04:49:40
+
+[04:49:40] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group decision-service
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+decision-service vacancies       0          137             150             13              rdkafka-5980430e-332a-4450-a4c5-e9e79f8b387f /172.21.0.4     rdkafka
+
+[04:49:47] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group iceberg-sink
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+iceberg-sink    answers         0          273             274             1               rdkafka-18ddbf7b-e76f-4086-9519-e16b4263e730 /172.21.0.5     rdkafka
+
+===== 04:50:26
+
+[04:50:26] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group decision-service
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+decision-service vacancies       0          138             150             12              rdkafka-5980430e-332a-4450-a4c5-e9e79f8b387f /172.21.0.4     rdkafka
+
+[04:50:34] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group iceberg-sink
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+iceberg-sink    answers         0          275             276             1               rdkafka-18ddbf7b-e76f-4086-9519-e16b4263e730 /172.21.0.5     rdkafka
+
+===== 04:51:11
+
+[04:51:11] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group decision-service
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+decision-service vacancies       0          139             150             11              rdkafka-5980430e-332a-4450-a4c5-e9e79f8b387f /172.21.0.4     rdkafka
+
+[04:51:18] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group iceberg-sink
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+iceberg-sink    answers         0          277             278             1               rdkafka-18ddbf7b-e76f-4086-9519-e16b4263e730 /172.21.0.5     rdkafka
+
+===== 04:51:55
+
+[04:51:55] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group decision-service
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+decision-service vacancies       0          140             150             10              rdkafka-5980430e-332a-4450-a4c5-e9e79f8b387f /172.21.0.4     rdkafka
+
+[04:52:03] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group iceberg-sink
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+iceberg-sink    answers         0          279             280             1               rdkafka-18ddbf7b-e76f-4086-9519-e16b4263e730 /172.21.0.5     rdkafka
+
+===== 04:52:40
+
+[04:52:40] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group decision-service
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+decision-service vacancies       0          140             150             10              rdkafka-5980430e-332a-4450-a4c5-e9e79f8b387f /172.21.0.4     rdkafka
+
+[04:52:46] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group iceberg-sink
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+iceberg-sink    answers         0          279             280             1               rdkafka-18ddbf7b-e76f-4086-9519-e16b4263e730 /172.21.0.5     rdkafka
+
+===== 04:53:24
+
+[04:53:24] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group decision-service
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+decision-service vacancies       0          141             150             9               rdkafka-5980430e-332a-4450-a4c5-e9e79f8b387f /172.21.0.4     rdkafka
+
+[04:53:32] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group iceberg-sink
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+iceberg-sink    answers         0          281             282             1               rdkafka-18ddbf7b-e76f-4086-9519-e16b4263e730 /172.21.0.5     rdkafka
+
+===== 04:54:09
+
+[04:54:09] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group decision-service
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+decision-service vacancies       0          142             150             8               rdkafka-5980430e-332a-4450-a4c5-e9e79f8b387f /172.21.0.4     rdkafka
+
+[04:54:16] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group iceberg-sink
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+iceberg-sink    answers         0          283             284             1               rdkafka-18ddbf7b-e76f-4086-9519-e16b4263e730 /172.21.0.5     rdkafka
+
+===== 04:54:55
+
+[04:54:55] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group decision-service
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+decision-service vacancies       0          143             150             7               rdkafka-5980430e-332a-4450-a4c5-e9e79f8b387f /172.21.0.4     rdkafka
+
+[04:55:02] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group iceberg-sink
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+iceberg-sink    answers         0          285             286             1               rdkafka-18ddbf7b-e76f-4086-9519-e16b4263e730 /172.21.0.5     rdkafka
+
+===== 04:55:39
+
+[04:55:39] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group decision-service
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+decision-service vacancies       0          143             150             7               rdkafka-5980430e-332a-4450-a4c5-e9e79f8b387f /172.21.0.4     rdkafka
+
+[04:55:47] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group iceberg-sink
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+iceberg-sink    answers         0          285             286             1               rdkafka-18ddbf7b-e76f-4086-9519-e16b4263e730 /172.21.0.5     rdkafka
+
+===== 04:56:26
+
+[04:56:26] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group decision-service
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+decision-service vacancies       0          144             150             6               rdkafka-5980430e-332a-4450-a4c5-e9e79f8b387f /172.21.0.4     rdkafka
+
+[04:56:33] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group iceberg-sink
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+iceberg-sink    answers         0          287             290             3               rdkafka-18ddbf7b-e76f-4086-9519-e16b4263e730 /172.21.0.5     rdkafka
+
+===== 04:57:10
+
+[04:57:10] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group decision-service
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+decision-service vacancies       0          146             150             4               rdkafka-5980430e-332a-4450-a4c5-e9e79f8b387f /172.21.0.4     rdkafka
+
+[04:57:21] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group iceberg-sink
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+iceberg-sink    answers         0          291             292             1               rdkafka-18ddbf7b-e76f-4086-9519-e16b4263e730 /172.21.0.5     rdkafka
+
+===== 04:57:58
+
+[04:57:58] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group decision-service
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+decision-service vacancies       0          147             150             3               rdkafka-5980430e-332a-4450-a4c5-e9e79f8b387f /172.21.0.4     rdkafka
+
+[04:58:06] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group iceberg-sink
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+iceberg-sink    answers         0          293             294             1               rdkafka-18ddbf7b-e76f-4086-9519-e16b4263e730 /172.21.0.5     rdkafka
+
+===== 04:58:44
+
+[04:58:44] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group decision-service
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+decision-service vacancies       0          148             150             2               rdkafka-5980430e-332a-4450-a4c5-e9e79f8b387f /172.21.0.4     rdkafka
+
+[04:58:55] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group iceberg-sink
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+iceberg-sink    answers         0          295             296             1               rdkafka-18ddbf7b-e76f-4086-9519-e16b4263e730 /172.21.0.5     rdkafka
+
+===== 04:59:34
+
+[04:59:34] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group decision-service
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+decision-service vacancies       0          148             150             2               rdkafka-5980430e-332a-4450-a4c5-e9e79f8b387f /172.21.0.4     rdkafka
+
+[04:59:41] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group iceberg-sink
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+iceberg-sink    answers         0          295             296             1               rdkafka-18ddbf7b-e76f-4086-9519-e16b4263e730 /172.21.0.5     rdkafka
+
+===== 05:00:20
+
+[05:00:20] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group decision-service
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+decision-service vacancies       0          149             150             1               rdkafka-5980430e-332a-4450-a4c5-e9e79f8b387f /172.21.0.4     rdkafka
+
+[05:00:29] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group iceberg-sink
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+iceberg-sink    answers         0          297             298             1               rdkafka-18ddbf7b-e76f-4086-9519-e16b4263e730 /172.21.0.5     rdkafka
+
+===== 05:01:08
+
+[05:01:08] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group decision-service
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+decision-service vacancies       0          149             150             1               rdkafka-5980430e-332a-4450-a4c5-e9e79f8b387f /172.21.0.4     rdkafka
+
+[05:01:14] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group iceberg-sink
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+iceberg-sink    answers         0          297             298             1               rdkafka-18ddbf7b-e76f-4086-9519-e16b4263e730 /172.21.0.5     rdkafka
+
+===== 05:01:43 (итог)
+
+[05:01:43] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group decision-service
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+decision-service vacancies       0          150             150             0               rdkafka-5980430e-332a-4450-a4c5-e9e79f8b387f /172.21.0.4     rdkafka
+
+[05:01:46] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group iceberg-sink
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+iceberg-sink    answers         0          299             300             1               rdkafka-18ddbf7b-e76f-4086-9519-e16b4263e730 /172.21.0.5     rdkafka

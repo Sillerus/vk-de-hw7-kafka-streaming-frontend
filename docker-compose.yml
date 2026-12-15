@@ -1,0 +1,81 @@
+name: hw7
+
+x-app: &app
+  image: hw7/app:1.0
+  build: ./app
+  depends_on:
+    kafka:
+      condition: service_healthy
+  volumes:
+    - ./:/work/repo
+    - ${HW6_DIR:-../vk-de-hw6-iceberg-spark-frontend}:/work/hw6
+  environment:
+    KAFKA_BOOTSTRAP: kafka:9092
+    OLLAMA_URL: http://ollama:11434
+    MODEL: ${MODEL:-d3:2b}
+    CHUNK_CHARS: ${CHUNK_CHARS:-1200}
+    BATCH_SIZE: ${BATCH_SIZE:-150}
+    PYTHONUNBUFFERED: "1"
+
+services:
+  kafka:
+    image: apache/kafka:4.1.0
+    container_name: hw7-kafka
+    hostname: kafka
+    environment:
+      KAFKA_NODE_ID: 1
+      KAFKA_PROCESS_ROLES: broker,controller
+      KAFKA_LISTENERS: PLAINTEXT://:9092,CONTROLLER://:9093
+      KAFKA_ADVERTISED_LISTENERS: PLAINTEXT://kafka:9092
+      KAFKA_CONTROLLER_LISTENER_NAMES: CONTROLLER
+      KAFKA_LISTENER_SECURITY_PROTOCOL_MAP: CONTROLLER:PLAINTEXT,PLAINTEXT:PLAINTEXT
+      KAFKA_CONTROLLER_QUORUM_VOTERS: 1@kafka:9093
+      KAFKA_OFFSETS_TOPIC_REPLICATION_FACTOR: 1
+      KAFKA_TRANSACTION_STATE_LOG_REPLICATION_FACTOR: 1
+      KAFKA_TRANSACTION_STATE_LOG_MIN_ISR: 1
+      KAFKA_GROUP_INITIAL_REBALANCE_DELAY_MS: 0
+      KAFKA_AUTO_CREATE_TOPICS_ENABLE: "false"
+      KAFKA_HEAP_OPTS: -Xms512m -Xmx512m
+    healthcheck:
+      test: ["CMD-SHELL", "/opt/kafka/bin/kafka-broker-api-versions.sh --bootstrap-server kafka:9092 > /dev/null 2>&1"]
+      interval: 5s
+      timeout: 20s
+      retries: 30
+
+  ollama:
+    image: ollama/ollama:latest
+    container_name: hw7-ollama
+    volumes:
+      - ollama:/root/.ollama
+    environment:
+      OLLAMA_KEEP_ALIVE: "-1"
+      OLLAMA_MAX_LOADED_MODELS: "1"
+
+  decision:
+    <<: *app
+    container_name: hw7-decision
+    command: ["python", "-m", "hw7.decision_service"]
+
+  sink:
+    <<: *app
+    container_name: hw7-sink
+    command: ["python", "-m", "hw7.sink"]
+
+  monitor:
+    <<: *app
+    container_name: hw7-monitor
+    command: ["python", "-m", "hw7.monitor"]
+
+  producer:
+    <<: *app
+    container_name: hw7-producer
+    profiles: ["tools"]
+    command: ["python", "-m", "hw7.producer"]
+
+  tools:
+    <<: *app
+    profiles: ["tools"]
+    command: ["python", "-c", "print('hw7 tools')"]
+
+volumes:
+  ollama:

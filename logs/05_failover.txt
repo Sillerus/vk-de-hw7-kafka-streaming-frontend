@@ -1,0 +1,37 @@
+[03:49:32] обработано 75 вакансий (offset группы), лаг 75: принудительно останавливаю сервис модели (SIGKILL)
+
+[03:49:32] $ docker kill --signal SIGKILL hw7-decision
+hw7-decision
+
+[03:49:34] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group decision-service
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+decision-service vacancies       0          75              150             75              rdkafka-4de966ed-68e5-45aa-83e7-290a19b767e6 /172.21.0.4     rdkafka
+[03:50:45] сервис стоит 71 с
+
+[03:50:45] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group decision-service
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID     HOST            CLIENT-ID
+decision-service vacancies       0          75              150             75              -               -               -
+
+Consumer group 'decision-service' has no active members.
+[03:51:48] сервис стоит 134 с, запускаю снова тем же контейнером
+
+[03:51:48] $ docker start hw7-decision
+hw7-decision
+[04:03:06] run_all.py остановился на ожидании строки о перезапуске (ошибка в шаблоне поиска по журналу сервиса); сервис уже перезапущен, дальше прогон ведёт finish_run.py
+
+$ docker logs hw7-decision (после перезапуска, первые строки)
+decision-service: модель d3:2b (Ollama 0.40.21), нарезка описания: по 1200 символов, группа decision-service
+[03:51:57] загрузка модели: 7.1 с
+[03:51:57] транзакционный producer decision-service-tx готов, незавершённые транзакции прежнего экземпляра отменены
+[03:51:58] назначена партиция vacancies[0], сохранённая позиция группы: offset 75
+[03:51:58] первое прочитанное сообщение: offset 75, vacancy_id 107267680
+[03:53:03] offset  75 vacancy_id=107267680 grade=middle (0.80) format=офис (0.87) chunks=2 65438 мс; части: [('middle', 'офис', 0.866), ('middle', 'офис', 0.658)]; зафиксировано: offset группы = 76
+[03:53:29] offset  76 vacancy_id=107266039 grade=middle (0.84) format=гибрид (0.76) chunks=1 25783 мс; части: [('middle', 'гибрид', 0.76)]; зафиксировано: offset группы = 77
+[03:53:55] offset  77 vacancy_id=107262459 grade=middle (0.94) format=гибрид (0.85) chunks=1 26149 мс; части: [('middle', 'гибрид', 0.853)]; зафиксировано: offset группы = 78
+
+[04:03:06] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group decision-service
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+decision-service vacancies       0          88              150             62              rdkafka-5980430e-332a-4450-a4c5-e9e79f8b387f /172.21.0.4     rdkafka

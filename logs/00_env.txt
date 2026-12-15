@@ -1,0 +1,126 @@
+[02:24:56] репозиторий C:\Users\aleksandr.moskovkin\Downloads\vk-edu\vk-de-hw7-kafka-streaming-frontend, каталог ДЗ 6 C:\Users\aleksandr.moskovkin\Downloads\vk-edu\vk-de-hw6-iceberg-spark-frontend
+
+[02:24:56] $ docker version --format Docker Engine {{.Server.Version}}, клиент {{.Client.Version}}
+Docker Engine 29.9.3, клиент 29.9.3
+
+[02:24:56] $ docker compose version
+Docker Compose version v5.7.1
+
+[02:24:57] $ docker info --format CPU {{.NCPU}}, память {{.MemTotal}} байт, ОС {{.OperatingSystem}}
+CPU 16, память 8185081856 байт, ОС Docker Desktop
+
+[02:24:58] $ docker compose --project-directory C:\Users\aleksandr.moskovkin\Downloads\vk-edu\vk-de-hw7-kafka-streaming-frontend -f C:\Users\aleksandr.moskovkin\Downloads\vk-edu\vk-de-hw7-kafka-streaming-frontend\docker-compose.yml down --remove-orphans
+ Container hw7-monitor Stopping 
+ Container hw7-decision Stopping 
+ Container hw7-sink Stopping 
+ Container hw7-ollama Stopping 
+ Container hw7-ollama Stopped 
+ Container hw7-monitor Stopped 
+ Container hw7-monitor Removing 
+ Container hw7-ollama Removing 
+ Container hw7-sink Stopped 
+ Container hw7-sink Removing 
+ Container hw7-decision Stopped 
+ Container hw7-decision Removing 
+ Container hw7-monitor Removed 
+ Container hw7-ollama Removed 
+ Container hw7-sink Removed 
+ Container hw7-decision Removed 
+ Container hw7-kafka Stopping 
+ Container hw7-kafka Stopped 
+ Container hw7-kafka Removing 
+ Container hw7-kafka Removed 
+ Network hw7_default Removing 
+ Network hw7_default Removed
+
+[02:24:58] $ docker compose --project-directory C:\Users\aleksandr.moskovkin\Downloads\vk-edu\vk-de-hw7-kafka-streaming-frontend -f C:\Users\aleksandr.moskovkin\Downloads\vk-edu\vk-de-hw7-kafka-streaming-frontend\docker-compose.yml build tools
+#1 [internal] load local bake definitions
+#1 reading from stdin 623B 0.0s done
+#1 DONE 0.0s
+
+#2 [internal] load build definition from Dockerfile
+#2 transferring dockerfile: 229B 0.0s done
+#2 DONE 0.0s
+
+#3 [internal] load metadata for docker.io/library/python:3.11-slim
+#3 ...
+
+#4 [auth] library/python:pull token for registry-1.docker.io
+#4 DONE 0.0s
+
+#3 [internal] load metadata for docker.io/library/python:3.11-slim
+#3 DONE 2.6s
+
+#5 [internal] load .dockerignore
+#5 transferring context: 2B done
+#5 DONE 0.0s
+
+#6 [1/4] FROM docker.io/library/python:3.11-slim@sha256:7032841967d07aa3353905945dc186901c89b6b319c61425f4439f677a4a8a34
+#6 resolve docker.io/library/python:3.11-slim@sha256:7032841967d07aa3353905945dc186901c89b6b319c61425f4439f677a4a8a34 0.0s done
+#6 DONE 0.0s
+
+#7 [internal] load build context
+#7 transferring context: 37B done
+#7 DONE 0.0s
+
+#8 [2/4] COPY requirements.txt /tmp/requirements.txt
+#8 CACHED
+
+#9 [3/4] RUN pip install --no-cache-dir -r /tmp/requirements.txt
+#9 CACHED
+
+#10 [4/4] WORKDIR /work/repo
+#10 CACHED
+
+#11 exporting to image
+#11 exporting layers done
+#11 exporting manifest sha256:a641960ab4d637fd949df8463f57614236ae2de8d8fdf0e4f7f63ee4429f87a6 done
+#11 exporting config sha256:ae0ec28e59560a0dfc784bd1866be882e822948524123189a263f7dc18696802 done
+#11 exporting attestation manifest sha256:223845ea85a46fb37d33ab1e13fb742a871f71a5107c2ae36ed0b810d4f73487 0.0s done
+#11 exporting manifest list sha256:cb3057b72c891d8a4a51e36478f44114ab4ce934f859f7c7b24c6c387d9a4807 0.0s done
+#11 naming to docker.io/hw7/app:1.0 done
+#11 unpacking to docker.io/hw7/app:1.0 done
+#11 DONE 0.1s
+
+#12 resolving provenance for metadata file
+#12 DONE 0.0s
+ Image hw7/app:1.0 Building 
+ Image hw7/app:1.0 Built
+
+[02:25:03] $ docker compose --project-directory C:\Users\aleksandr.moskovkin\Downloads\vk-edu\vk-de-hw7-kafka-streaming-frontend -f C:\Users\aleksandr.moskovkin\Downloads\vk-edu\vk-de-hw7-kafka-streaming-frontend\docker-compose.yml up -d kafka ollama
+ Network hw7_default Creating 
+ Network hw7_default Created 
+ Container hw7-ollama Creating 
+ Container hw7-kafka Creating 
+ Container hw7-ollama Created 
+ Container hw7-kafka Created 
+ Container hw7-ollama Starting 
+ Container hw7-kafka Starting 
+ Container hw7-ollama Started 
+ Container hw7-kafka Started
+
+[02:25:13] $ docker exec hw7-kafka /opt/kafka/bin/kafka-topics.sh --version
+4.1.0
+
+[02:25:15] $ docker exec hw7-ollama ollama -v
+ollama version is 0.40.21
+[02:25:15] Kafka (1 контейнер, KRaft) и Ollama запущены
+
+[02:25:17] $ ollama pull d3:2b
+verifying sha256 digest 
+writing manifest 
+removing unused layers 
+success
+[02:25:17] модель d3:2b загружена
+
+[02:25:18] $ ollama pull tev1:0.8b
+verifying sha256 digest 
+writing manifest 
+removing unused layers 
+success
+[02:25:18] модель tev1:0.8b загружена
+
+[02:25:18] $ docker exec hw7-ollama ollama list
+NAME         ID              SIZE      MODIFIED               
+tev1:0.8b    abc31fdb0bf5    833 MB    Less than a second ago    
+d3:2b        e1b3991aa480    3.2 GB    1 second ago

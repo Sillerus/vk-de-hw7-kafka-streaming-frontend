@@ -1,0 +1,105 @@
+[05:01:59] Этап 5: проверка таблицы Iceberg и выгрузка ответов
+
+[05:01:59] $ docker compose run tools python -m hw7.verify
+[05:02:03] отправлено в поток: 150 вакансий, уникальных id 150
+[05:02:08] топик vacancies: сообщений 150, end offset 150, уникальных id 150
+[05:02:18] топик answers: end offset 300 (вместе с маркерами транзакций); подтверждённых ответов 150, уникальных id 150; с неподтверждёнными (read_uncommitted) 150, из них отменённых транзакций 0
+[05:02:20] Iceberg stream.vacancy_answers: строк 150, уникальных vacancy_id 150, дублей 0, потерянных 0, лишних 0, снапшотов 150
+[05:02:20] ИТОГ: ни одна вакансия не потеряна и не записана дважды
+[05:02:21] выгружено в answers/vacancy_answers.csv: 150 строк, колонки ['vacancy_id', 'grade', 'work_format', 'model', 'answered_at', 'grade_confidence', 'work_format_confidence', 'chunks', 'inference_ms']
+[05:02:21] время ответов: 02:29:32 .. 05:01:23, 9111 с; самый длинный промежуток 218 с между ответами #75 и #76 (остановка сервиса)
+[05:02:21] скорость: 0.98 вакансий/мин с учётом остановки, 1.00 вакансий/мин без неё; среднее время модели на вакансию 60.14 с, частей в среднем 2.12
+[05:02:21] лаг группы decision-service по снимкам kafka-consumer-groups.sh (logs/05_lag.txt): {'samples': 197, 'max_lag': 150, 'mean_lag_while_busy': 74.7, 'final_lag': 0}
+
+грейд по модели против опыта в вакансии (experience):
+grade               junior  middle  senior
+experience                                
+Более 6 лет              0       2       7
+Нет опыта                4       2       0
+От 1 года до 3 лет       7      63       0
+От 3 до 6 лет            0      54      11
+
+формат по модели против графика в вакансии (schedule):
+work_format       гибрид  не указано  офис  удалённо
+schedule                                            
+Гибкий график          2           1     0         0
+Полный день           36          10    39         8
+Удаленная работа      19           7     0        28
+
+формат по модели против ключевых слов в тексте:
+work_format  гибрид  не указано  офис  удалённо
+keyword_ref                                    
+гибрид           28           0     1         0
+не указано        1          12     6         0
+офис              2           3    26         0
+удалённо         26           3     6        36
+
+{
+ "sent": 150,
+ "topic_vacancies": 150,
+ "answers_committed": 150,
+ "answers_with_aborted": 150,
+ "iceberg_rows": 150,
+ "iceberg_unique": 150,
+ "duplicates": 0,
+ "missing": 0,
+ "extra": 0,
+ "ok": true,
+ "snapshots": 150,
+ "speed_per_min_total": 0.98,
+ "speed_per_min_active": 1.0,
+ "pause_seconds": 218,
+ "duration_seconds": 9111,
+ "mean_inference_s": 60.14,
+ "mean_chunks": 2.12,
+ "grade_counts": {
+  "middle": 121,
+  "senior": 18,
+  "junior": 11
+ },
+ "format_counts": {
+  "гибрид": 57,
+  "офис": 39,
+  "удалённо": 36,
+  "не указано": 18
+ },
+ "keyword_agreement": 0.68,
+ "remote_by_schedule": 54,
+ "remote_hits": 28,
+ "lag": {
+  "samples": 197,
+  "max_lag": 150,
+  "mean_lag_while_busy": 74.7,
+  "final_lag": 0
+ }
+}
+ Container hw7-kafka Running 
+ Container hw7-kafka Waiting 
+ Container hw7-kafka Healthy 
+ Container hw7-tools-run-25cd59cfc65c Creating 
+ Container hw7-tools-run-25cd59cfc65c Created
+
+[05:02:21] $ docker compose --project-directory C:\Users\aleksandr.moskovkin\Downloads\vk-edu\vk-de-hw7-kafka-streaming-frontend -f C:\Users\aleksandr.moskovkin\Downloads\vk-edu\vk-de-hw7-kafka-streaming-frontend\docker-compose.yml down --remove-orphans
+ Container hw7-decision Stopping 
+ Container hw7-monitor Stopping 
+ Container hw7-sink Stopping 
+ Container hw7-ollama Stopping 
+ Container hw7-monitor Stopped 
+ Container hw7-decision Stopped 
+ Container hw7-decision Removing 
+ Container hw7-monitor Removing 
+ Container hw7-sink Stopped 
+ Container hw7-sink Removing 
+ Container hw7-monitor Removed 
+ Container hw7-decision Removed 
+ Container hw7-sink Removed 
+ Container hw7-kafka Stopping 
+ Container hw7-ollama Stopped 
+ Container hw7-ollama Removing 
+ Container hw7-ollama Removed 
+ Container hw7-kafka Stopped 
+ Container hw7-kafka Removing 
+ Container hw7-kafka Removed 
+ Network hw7_default Removing 
+ Network hw7_default Removed
+[05:02:25] готово: журналы в logs/, ответы в answers/vacancy_answers.csv

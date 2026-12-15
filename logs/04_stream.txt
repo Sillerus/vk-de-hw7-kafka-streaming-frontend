@@ -1,0 +1,61 @@
+[02:25:31] Этап 4: поток. Модель d3:2b, нарезка 1200 символов (0 = целиком), остановка после 75 вакансий на 120 с
+
+[02:25:31] $ docker compose run tools python -m hw7.sink --init
+[02:27:27] прежняя таблица stream.vacancy_answers удалена
+[02:27:27] создана таблица stream.vacancy_answers в каталоге ДЗ 6 (warehouse/catalog.db), location warehouse/stream/vacancy_answers
+table {
+  1: vacancy_id: required long
+  2: grade: required string
+  3: work_format: required string
+  4: model: required string
+  5: answered_at: required string
+  6: grade_confidence: required double
+  7: work_format_confidence: required double
+  8: chunks: required int
+  9: inference_ms: required long
+}
+ Container hw7-kafka Running 
+ Container hw7-kafka Waiting 
+ Container hw7-kafka Healthy 
+ Container hw7-tools-run-79d6f89b5033 Creating 
+ Container hw7-tools-run-79d6f89b5033 Created
+
+[02:27:27] $ docker compose --project-directory C:\Users\aleksandr.moskovkin\Downloads\vk-edu\vk-de-hw7-kafka-streaming-frontend -f C:\Users\aleksandr.moskovkin\Downloads\vk-edu\vk-de-hw7-kafka-streaming-frontend\docker-compose.yml up -d --no-deps monitor sink decision
+ Container hw7-sink Creating 
+ Container hw7-decision Creating 
+ Container hw7-monitor Creating 
+ Container hw7-monitor Created 
+ Container hw7-sink Created 
+ Container hw7-decision Created 
+ Container hw7-sink Starting 
+ Container hw7-decision Starting 
+ Container hw7-monitor Starting 
+ Container hw7-decision Started 
+ Container hw7-sink Started 
+ Container hw7-monitor Started
+[02:28:21] сервис модели готов, запускаю отправителя
+[02:28:58] отправитель закончил за 37 с
+
+[02:28:58] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group decision-service
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+decision-service vacancies       0          -               150             -               rdkafka-4de966ed-68e5-45aa-83e7-290a19b767e6 /172.21.0.4     rdkafka
+[05:01:37] все 150 ответов в Iceberg
+
+[05:01:48] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group decision-service
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+decision-service vacancies       0          150             150             0               rdkafka-5980430e-332a-4450-a4c5-e9e79f8b387f /172.21.0.4     rdkafka
+
+[05:01:52] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group iceberg-sink
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+iceberg-sink    answers         0          299             300             1               rdkafka-18ddbf7b-e76f-4086-9519-e16b4263e730 /172.21.0.5     rdkafka
+
+[05:01:54] $ docker compose --project-directory C:\Users\aleksandr.moskovkin\Downloads\vk-edu\vk-de-hw7-kafka-streaming-frontend -f C:\Users\aleksandr.moskovkin\Downloads\vk-edu\vk-de-hw7-kafka-streaming-frontend\docker-compose.yml stop decision sink monitor
+ Container hw7-decision Stopping 
+ Container hw7-sink Stopping 
+ Container hw7-monitor Stopping 
+ Container hw7-decision Stopped 
+ Container hw7-sink Stopped 
+ Container hw7-monitor Stopped

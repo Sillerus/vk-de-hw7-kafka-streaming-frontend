@@ -1,0 +1,41 @@
+[02:05:33] Этап 4: поток. Модель d3:2b, нарезка 1200 символов (0 = целиком), остановка после 75 вакансий на 120 с
+
+[02:05:33] $ docker compose run tools python -m hw7.sink --init
+[02:05:39] создана таблица stream.vacancy_answers в каталоге ДЗ 6 (warehouse/catalog.db), location warehouse/stream/vacancy_answers
+table {
+  1: vacancy_id: required long
+  2: grade: required string
+  3: work_format: required string
+  4: model: required string
+  5: answered_at: required string
+  6: grade_confidence: required double
+  7: work_format_confidence: required double
+  8: chunks: required int
+  9: inference_ms: required long
+}
+ Container hw7-kafka Running 
+ Container hw7-kafka Waiting 
+ Container hw7-kafka Healthy 
+ Container hw7-tools-run-727abf9477b4 Creating 
+ Container hw7-tools-run-727abf9477b4 Created
+
+[02:05:40] $ docker compose --project-directory C:\Users\aleksandr.moskovkin\Downloads\vk-edu\vk-de-hw7-kafka-streaming-frontend -f C:\Users\aleksandr.moskovkin\Downloads\vk-edu\vk-de-hw7-kafka-streaming-frontend\docker-compose.yml up -d --no-deps monitor sink decision
+ Container hw7-sink Creating 
+ Container hw7-decision Creating 
+ Container hw7-monitor Creating 
+ Container hw7-sink Created 
+ Container hw7-decision Created 
+ Container hw7-monitor Created 
+ Container hw7-sink Starting 
+ Container hw7-monitor Starting 
+ Container hw7-decision Starting 
+ Container hw7-sink Started 
+ Container hw7-monitor Started 
+ Container hw7-decision Started
+[02:06:31] сервис модели готов, запускаю отправителя
+[02:07:06] отправитель закончил за 35 с
+
+[02:07:06] $ kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group decision-service
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+decision-service vacancies       0          -               150             -               rdkafka-fee1e0cf-c905-4c59-8826-6ae2d613a44f /172.21.0.6     rdkafka

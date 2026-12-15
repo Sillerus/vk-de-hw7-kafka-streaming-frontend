@@ -1,0 +1,39 @@
+{
+ "sent": 150,
+ "topic_vacancies": 150,
+ "answers_committed": 150,
+ "answers_with_aborted": 150,
+ "iceberg_rows": 150,
+ "iceberg_unique": 150,
+ "duplicates": 0,
+ "missing": 0,
+ "extra": 0,
+ "ok": true,
+ "snapshots": 150,
+ "speed_per_min_total": 0.98,
+ "speed_per_min_active": 1.0,
+ "pause_seconds": 218,
+ "duration_seconds": 9111,
+ "mean_inference_s": 60.14,
+ "mean_chunks": 2.12,
+ "grade_counts": {
+  "middle": 121,
+  "senior": 18,
+  "junior": 11
+ },
+ "format_counts": {
+  "гибрид": 57,
+  "офис": 39,
+  "удалённо": 36,
+  "не указано": 18
+ },
+ "keyword_agreement": 0.68,
+ "remote_by_schedule": 54,
+ "remote_hits": 28,
+ "lag": {
+  "samples": 197,
+  "max_lag": 150,
+  "mean_lag_while_busy": 74.7,
+  "final_lag": 0
+ }
+}
